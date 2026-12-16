@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://villagraciaa.github.io/sitemap.xml
