@@ -1,0 +1,28 @@
+{
+  "scopus": {
+    "profile": "https://www.scopus.com/authid/detail.uri?authorId=54892039000",
+    "snapshot_date": null,
+    "records": 68,
+    "citations": 911,
+    "h_index": 16,
+    "i10_index": 28
+  },
+  "ad_scientific_index": {
+    "profile": "https://adscientificindex.com/scientist/al-rey-villagracia/357250/",
+    "retrieved_date": "2026-12-17",
+    "snapshot_date": null,
+    "crawl_age": "Approximately four months",
+    "citations": 1201,
+    "h_index": 18,
+    "i10_index": 34,
+    "recent_five_years": {
+      "citations": 793,
+      "h_index": 14,
+      "i10_index": 25
+    }
+  },
+  "google_scholar": {
+    "profile": "https://scholar.google.com/citations?user=cImC570AAAAJ&hl=en",
+    "status": "Direct metrics not independently accessible"
+  }
+}
