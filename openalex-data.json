@@ -1,0 +1,1489 @@
+{
+  "retrieved_date": "2026-12-17",
+  "author_id": "A5056690282",
+  "source": "OpenAlex via ScholarGPT author-ID query",
+  "records": [
+    {
+      "openalex_id": "https://openalex.org/W3166001716",
+      "title": "Biomass–derived cellulose nanofibrils membrane from rice straw as sustainable separator for high performance supercapacitor",
+      "doi": "10.1016/j.indcrop.2021.113694",
+      "publication_date": "2021-06-05",
+      "cited_by_count": 108,
+      "authors": [
+        "Md. Asadul Islam",
+        "Hui Lin Ong",
+        "Al Rey Villagracia",
+        "Khairul Anwar Abdul Halim",
+        "Akhilesh Babu Ganganboina",
+        "Ruey‐an Doong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Biomass–derived cellulose nanofibrils membrane from rice straw as sustainable separator for high performance supercapacitor",
+      "scopus_doi": "10.1016/j.indcrop.2021.113694",
+      "scopus_export_citations": 77
+    },
+    {
+      "openalex_id": "https://openalex.org/W2465394357",
+      "title": "Hydrogen adsorption on pristine, defected, and 3d-block transition metal-doped penta-graphene",
+      "doi": "10.1016/j.ijhydene.2016.06.035",
+      "publication_date": "2016-06-26",
+      "cited_by_count": 98,
+      "authors": [
+        "John Isaac Enriquez",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Hydrogen adsorption on pristine, defected, and 3d-block transition metal-doped penta-graphene",
+      "scopus_doi": "10.1016/j.ijhydene.2016.06.035",
+      "scopus_export_citations": 88
+    },
+    {
+      "openalex_id": "https://openalex.org/W2346977782",
+      "title": "Characterization of nanocellulose recovery from Elaeis guineensis frond for sustainable development",
+      "doi": "10.1007/s10098-016-1191-2",
+      "publication_date": "2016-05-03",
+      "cited_by_count": 93,
+      "authors": [
+        "Muhammad Safwan Mohaiyiddin",
+        "Ong Hui Lin",
+        "Wei Tieng Owi",
+        "Chi Hoong Chan",
+        "Chin Hua Chia",
+        "Sarani Zakaria",
+        "Al Rey Villagracia",
+        "Hazizan Md Akil"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Characterization of nanocellulose recovery from Elaeis guineensis frond for sustainable development",
+      "scopus_doi": "10.1007/s10098-016-1191-2",
+      "scopus_export_citations": 69
+    },
+    {
+      "openalex_id": "https://openalex.org/W2792609145",
+      "title": "Ca and K decorated germanene as hydrogen storage: An ab initio study",
+      "doi": "10.1016/j.ijhydene.2018.01.071",
+      "publication_date": "2018-02-10",
+      "cited_by_count": 70,
+      "authors": [
+        "Kurt Irvin M. Rojas",
+        "Al Rey Villagracia",
+        "Joaquin Lorenzo Moreno",
+        "Melanie Yadao David",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Ca and K decorated germanene as hydrogen storage: An ab initio study",
+      "scopus_doi": "10.1016/j.ijhydene.2018.01.071",
+      "scopus_export_citations": 62
+    },
+    {
+      "openalex_id": "https://openalex.org/W2474205389",
+      "title": "Microwave drying characteristics of microalgae (Chlorella vulgaris) for biofuel production",
+      "doi": "10.1007/s10098-016-1169-0",
+      "publication_date": "2016-03-31",
+      "cited_by_count": 65,
+      "authors": [
+        "Al Rey Villagracia",
+        "Andres Philip Mayol",
+        "Aristotle T. Ubando",
+        "Jose Bienvenido Manuel Biona",
+        "Nelson Arboleda",
+        "Melanie Yadao David",
+        "Roy B. Tumlos",
+        "Henry V. Lee",
+        "Ong Hui Lin",
+        "Rafael Atillo Espiritu",
+        "Alvin B. Culaba",
+        "Hideaki Kasai"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Microwave drying characteristics of microalgae (Chlorella vulgaris) for biofuel production",
+      "scopus_doi": "10.1007/s10098-016-1169-0",
+      "scopus_export_citations": 49
+    },
+    {
+      "openalex_id": "https://openalex.org/W2957436704",
+      "title": "Unveiling the physicochemical properties of natural Citrus aurantifolia crosslinked tapioca starch/nanocellulose bionanocomposites",
+      "doi": "10.1016/j.indcrop.2019.111548",
+      "publication_date": "2019-07-12",
+      "cited_by_count": 58,
+      "authors": [
+        "Wei Tieng Owi",
+        "Hui Lin Ong",
+        "Sam Sung Ting",
+        "Al Rey Villagracia",
+        "Cheng-Kuo Tsai",
+        "Hazizan Md Akil"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Unveiling the physicochemical properties of natural Citrus aurantifolia crosslinked tapioca starch/nanocellulose bionanocomposites",
+      "scopus_doi": "10.1016/j.indcrop.2019.111548",
+      "scopus_export_citations": 53
+    },
+    {
+      "openalex_id": "https://openalex.org/W4392390128",
+      "title": "Bio‐based nanomaterials for energy application: A review",
+      "doi": "10.1002/vjch.202300158",
+      "publication_date": "2024-02-01",
+      "cited_by_count": 23,
+      "authors": [
+        "Nur Atirah Afifah Sezali",
+        "Hui Lin Ong",
+        "Al Rey Villagracia",
+        "Tuan‐Dung Hoang"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Bio-based nanomaterials for energy application: A review",
+      "scopus_doi": "10.1002/vjch.202300158",
+      "scopus_export_citations": 5
+    },
+    {
+      "openalex_id": "https://openalex.org/W2014594771",
+      "title": "Theoretical Investigation on Single‐Wall Carbon Nanotubes Doped with Nitrogen, Pyridine‐Like Nitrogen Defects, and Transition Metal Atoms",
+      "doi": "10.1155/2012/104891",
+      "publication_date": "2012-01-01",
+      "cited_by_count": 57,
+      "authors": [
+        "Michael Mananghaya",
+        "Emmanuel Tapas Rodulfo",
+        "Gil Nonato C. Santos",
+        "Al Rey Villagracia",
+        "Alvin Noe Ladines"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Theoretical investigation on single-wall carbon nanotubes doped with nitrogen, pyridine-like nitrogen defects, and transition metal atoms",
+      "scopus_doi": "10.1155/2012/104891",
+      "scopus_export_citations": 48
+    },
+    {
+      "openalex_id": "https://openalex.org/W3202701778",
+      "title": "A Review on Nanocellulose and Its Application in Supercapacitors",
+      "doi": "10.1002/mame.202100556",
+      "publication_date": "2021-10-13",
+      "cited_by_count": 42,
+      "authors": [
+        "Nur Atirah Afifah Sezali",
+        "Hui Lin Ong",
+        "Nora Jullok",
+        "Al Rey Villagracia",
+        "Ruey‐an Doong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "A Review on Nanocellulose and Its Application in Supercapacitors",
+      "scopus_doi": "10.1002/mame.202100556",
+      "scopus_export_citations": 24
+    },
+    {
+      "openalex_id": "https://openalex.org/W7131115903",
+      "title": "DFT study on the electronic and optical properties of graphene-Ti 2 CO 2 bilayer heterostructure",
+      "doi": "10.1088/1755-1315/1587/1/012056",
+      "publication_date": "2026-02-01",
+      "cited_by_count": 1,
+      "authors": [
+        "Al Rey Villagracia",
+        "Hui Lin Ong",
+        "Gap Soo Chang"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W2995036778",
+      "title": "Performance evaluation of Ag/SnO2 nanocomposite materials as coating material with high capability on antibacterial activity",
+      "doi": "10.1016/j.asej.2019.11.009",
+      "publication_date": "2019-12-18",
+      "cited_by_count": 30,
+      "authors": [
+        "Eduardo B. Tibayan",
+        "Muhammad Akhsin Muflikhun",
+        "Vipin Kumar",
+        "Christine Fisher",
+        "Al Rey Villagracia",
+        "Gil Nonato C. Santos"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Performance evaluation of Ag/SnO2 nanocomposite materials as coating material with high capability on antibacterial activity",
+      "scopus_doi": "10.1016/j.asej.2019.11.009",
+      "scopus_export_citations": 25
+    },
+    {
+      "openalex_id": "https://openalex.org/W2588431841",
+      "title": "DFT Investigation on the Electronic and Water Adsorption Properties of Pristine and N-Doped TiO2 Nanotubes for Photocatalytic Water Splitting Applications",
+      "doi": "10.1007/s11664-017-5342-y",
+      "publication_date": "2017-02-13",
+      "cited_by_count": 28,
+      "authors": [
+        "John Isaac Enriquez",
+        "Joaquin Lorenzo V. Moreno",
+        "Melanie Yadao David",
+        "Nelson Arboleda",
+        "Ong Hui Lin",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "DFT Investigation on the Electronic and Water Adsorption Properties of Pristine and N-Doped TiO2 Nanotubes for Photocatalytic Water Splitting Applications",
+      "scopus_doi": "10.1007/s11664-017-5342-y",
+      "scopus_export_citations": 25
+    },
+    {
+      "openalex_id": "https://openalex.org/W2781835747",
+      "title": "Swelling behavior and chemical stability of chitosan/nanocellulose biocomposites",
+      "doi": "10.1002/pc.24712",
+      "publication_date": "2018-01-03",
+      "cited_by_count": 28,
+      "authors": [
+        "Muhammad Safwan Mohaiyiddin",
+        "Hui Lin Ong",
+        "Muhammad Bisyrul Hafi Othman",
+        "Nurhidayatullaili Muhd Julkapli",
+        "Al Rey Villagracia",
+        "Hazizan Md Akil"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Swelling behavior and chemical stability of chitosan/nanocellulose biocomposites",
+      "scopus_doi": "10.1002/pc.24712",
+      "scopus_export_citations": 24
+    },
+    {
+      "openalex_id": "https://openalex.org/W2912414514",
+      "title": "Investigation of reverse ionic diffusion in forward-osmosis-aided dewatering of microalgae: A molecular dynamics study",
+      "doi": "10.1016/j.biortech.2019.01.109",
+      "publication_date": "2019-01-25",
+      "cited_by_count": 28,
+      "authors": [
+        "Jester N. Itliong",
+        "Al Rey Villagracia",
+        "Joaquin Lorenzo V. Moreno",
+        "Kurt Irvin M. Rojas",
+        "Gian Paolo O. Bernardo",
+        "Melanie Yadao David",
+        "Robby B. Manrique",
+        "Aristotle T. Ubando",
+        "Alvin B. Culaba",
+        "Allan Abraham B. Padama",
+        "Hui Lin Ong",
+        "Jo‐Shu Chang",
+        "Wei‐Hsin Chen",
+        "Hideaki Kasai",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Investigation of reverse ionic diffusion in forward-osmosis-aided dewatering of microalgae: A molecular dynamics study",
+      "scopus_doi": "10.1016/j.biortech.2019.01.109",
+      "scopus_export_citations": 24
+    },
+    {
+      "openalex_id": "https://openalex.org/W2046968087",
+      "title": "Theoretical Investigation on the Solubilization in Water of Functionalized Single-Wall Carbon Nanotubes",
+      "doi": "10.1155/2012/780815",
+      "publication_date": "2011-11-21",
+      "cited_by_count": 28,
+      "authors": [
+        "Michael Mananghaya",
+        "Emmanuel Tapas Rodulfo",
+        "Gil Nonato C. Santos",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Theoretical investigation on the solubilization in water of functionalized single-wall carbon nanotubes",
+      "scopus_doi": "10.1155/2012/780815",
+      "scopus_export_citations": 27
+    },
+    {
+      "openalex_id": "https://openalex.org/W2599804424",
+      "title": "Ab initio study on hydrogen interaction with calcium decorated silicon carbide nanotube",
+      "doi": "10.1016/j.ijhydene.2017.03.057",
+      "publication_date": "2017-04-01",
+      "cited_by_count": 25,
+      "authors": [
+        "Jessiel Siaron Gueriba",
+        "Allan Abraham B. Padama",
+        "Al Rey Villagracia",
+        "Melanie Yadao David",
+        "Nelson Arboleda",
+        "Hideaki Kasai"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Ab initio study on hydrogen interaction with calcium decorated silicon carbide nanotube",
+      "scopus_doi": "10.1016/j.ijhydene.2017.03.057",
+      "scopus_export_citations": 23
+    },
+    {
+      "openalex_id": "https://openalex.org/W3047929245",
+      "title": "Revealing the Water Resistance, Thermal and Biodegradation Properties of Citrus aurantifolia Crosslinked Tapioca Starch/Nanocellulose Bionanocomposites",
+      "doi": "10.1007/s10924-020-01852-2",
+      "publication_date": "2020-08-07",
+      "cited_by_count": 25,
+      "authors": [
+        "Hui Lin Ong",
+        "Al Rey Villagracia",
+        "Wei Tieng Owi",
+        "Sung Ting Sam",
+        "Hazizan Md Akil"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Revealing the Water Resistance, Thermal and Biodegradation Properties of Citrus aurantifolia Crosslinked Tapioca Starch/Nanocellulose Bionanocomposites",
+      "scopus_doi": "10.1007/s10924-020-01852-2",
+      "scopus_export_citations": 16
+    },
+    {
+      "openalex_id": "https://openalex.org/W4311218192",
+      "title": "One-pot preparation of highly porous paddy waste derived-cellulose-silica nanocomposite membrane separator for advanced performances of supercapacitor",
+      "doi": "10.1007/s10570-022-04979-8",
+      "publication_date": "2022-12-12",
+      "cited_by_count": 20,
+      "authors": [
+        "Md. Asadul Islam",
+        "Hui Lin Ong",
+        "Nur Atirah Afifah Sezali",
+        "Al Rey Villagracia",
+        "Hai Linh Tran",
+        "Chih-Yi Yeh",
+        "Cheng-Kuo Tsai",
+        "Ruey‐an Doong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "One-pot preparation of highly porous paddy waste derived-cellulose-silica nanocomposite membrane separator for advanced performances of supercapacitor",
+      "scopus_doi": "10.1007/s10570-022-04979-8",
+      "scopus_export_citations": 8
+    },
+    {
+      "openalex_id": "https://openalex.org/W2554729175",
+      "title": "H2adsorption on K decorated germanene surface: an ab-initio investigation",
+      "doi": "10.1088/2053-1591/3/11/115015",
+      "publication_date": "2016-11-10",
+      "cited_by_count": 23,
+      "authors": [
+        "Kurt Irvin M. Rojas",
+        "Al Rey Villagracia",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "H2 adsorption on K decorated germanene surface: An ab-initio investigation",
+      "scopus_doi": "10.1088/2053-1591/3/11/115015",
+      "scopus_export_citations": 20
+    },
+    {
+      "openalex_id": "https://openalex.org/W2285983817",
+      "title": "Comparative Study of Microcelluloses Isolated From Two Different Biomasses with Commercial Cellulose",
+      "doi": "10.15376/biores.11.2.3453-3465",
+      "publication_date": "2016-02-22",
+      "cited_by_count": 22,
+      "authors": [
+        "Wei Tieng Owi",
+        "Ong Hui Lin",
+        "Sung Ting Sam",
+        "Chin Hua Chia",
+        "Sarani Zakaria",
+        "Muhammad Safwan Mohaiyiddin",
+        "Al Rey Villagracia",
+        "Gil Nonato C. Santos",
+        "Hazizan Md Akil"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Comparative study of microcelluloses isolated from two different biomasses with commercial cellulose",
+      "scopus_doi": "10.15376/biores.11.2.3453-3465",
+      "scopus_export_citations": 14
+    },
+    {
+      "openalex_id": "https://openalex.org/W4362693513",
+      "title": "Review—Bibliometrics and Current Research Trends on Direct Carbon-Solid Oxide Fuel Cells Utilizing Biomass as Fuel",
+      "doi": "10.1149/1945-7111/accb6d",
+      "publication_date": "2023-04-01",
+      "cited_by_count": 13,
+      "authors": [
+        "Michelle S. Carbonell",
+        "Al Rey Villagracia",
+        "Hui Lin Ong",
+        "Ruey‐an Doong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Review—Bibliometrics and Current Research Trends on Direct Carbon-Solid Oxide Fuel Cells Utilizing Biomass as Fuel",
+      "scopus_doi": "10.1149/1945-7111/accb6d",
+      "scopus_export_citations": 5
+    },
+    {
+      "openalex_id": "https://openalex.org/W3106576425",
+      "title": "Hydrogen adsorption on calcium, potassium, and magnesium-decorations aluminene using density functional theory",
+      "doi": "10.1016/j.ijhydene.2020.11.087",
+      "publication_date": "2020-12-03",
+      "cited_by_count": 19,
+      "authors": [
+        "Al Rey Villagracia",
+        "Hui Lin Ong",
+        "Dhan Shemaiah Bayasen",
+        "Hsin Lin",
+        "Melanie Yadao David",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Hydrogen adsorption on calcium, potassium, and magnesium-decorations aluminene using density functional theory",
+      "scopus_doi": "10.1016/j.ijhydene.2020.11.087",
+      "scopus_export_citations": 10
+    },
+    {
+      "openalex_id": "https://openalex.org/W2912571741",
+      "title": "First principles study of H2 adsorption on Ni-decorated silicene",
+      "doi": "10.1088/2053-1591/ab0294",
+      "publication_date": "2019-02-06",
+      "cited_by_count": 18,
+      "authors": [
+        "Kurt Irvin M. Rojas",
+        "Al Rey Villagracia",
+        "Shaira C Narido",
+        "Joaquin Lorenzo V Moreno",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "First principles study of H2 adsorption on Ni-decorated silicene",
+      "scopus_doi": "10.1088/2053-1591/ab0294",
+      "scopus_export_citations": 15
+    },
+    {
+      "openalex_id": "https://openalex.org/W2953733766",
+      "title": "First Principles Investigation on H2 Adsorption on the Pristine 2-Dimensional Hexagonal Aluminum",
+      "doi": "10.1088/1755-1315/268/1/012135",
+      "publication_date": "2019-06-01",
+      "cited_by_count": 18,
+      "authors": [
+        "Al Rey Villagracia",
+        "Hui Lin Ong",
+        "Melanie Yadao David",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "First Principles Investigation on H2 Adsorption on the Pristine 2-Dimensional Hexagonal Aluminum",
+      "scopus_doi": "10.1088/1755-1315/268/1/012135",
+      "scopus_export_citations": 16
+    },
+    {
+      "openalex_id": "https://openalex.org/W2468918308",
+      "title": "Utilization of Modified Palm Kernel Shell for Biocomposites Production",
+      "doi": "10.4028/www.scientific.net/kem.700.60",
+      "publication_date": "2016-07-01",
+      "cited_by_count": 17,
+      "authors": [
+        "Hui Lin Ong",
+        "Toh Guat Yee",
+        "N.A. Nik Nur Azza",
+        "Muhammad Safwan",
+        "Al Rey Villagracia",
+        "Kwok‐Mern Chin",
+        "Mohd Mustafa Al Bakri Abdullah"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Utilization of modified palm kernel shell for biocomposites production",
+      "scopus_doi": "10.4028/www.scientific.net/KEM.700.60",
+      "scopus_export_citations": 13
+    },
+    {
+      "openalex_id": "https://openalex.org/W4408224084",
+      "title": "Molecular docking and dynamics of potential inhibitors of NS5 protein methyltransferase domain of dengue virus serotype 3 derived from marine sponges",
+      "doi": "10.1007/s44371-025-00107-0",
+      "publication_date": "2025-03-07",
+      "cited_by_count": 3,
+      "authors": [
+        "Beatrice Paula G. Pascua",
+        "Samantha Louise Casiguran",
+        "Al Rey Villagracia",
+        "Rafael Atillo Espiritu"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W2554710752",
+      "title": "Investigation of the drying characteristics of microalgae using microwave irradiation",
+      "doi": "10.1109/hnicem.2015.7393272",
+      "publication_date": "2015-12-01",
+      "cited_by_count": 16,
+      "authors": [
+        "Andres Philip Mayol",
+        "Alvin B. Culaba",
+        "Al Rey Villagracia",
+        "Aristotle T. Ubando",
+        "Jose Bienvenido Manuel Biona",
+        "Hui Lin Ong",
+        "Rafael Atillo Espiritu",
+        "Henry V. Lee",
+        "Roy B. Tumlos",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Investigation of the drying characteristics of microalgae using microwave irradiation",
+      "scopus_doi": "10.1109/HNICEM.2015.7393272",
+      "scopus_export_citations": 10
+    },
+    {
+      "openalex_id": "https://openalex.org/W2612256506",
+      "title": "Effects of salinity on the CO2 permeation across lipid bilayer for microalgae biofixation: a molecular dynamics study",
+      "doi": "10.1007/s10811-017-1156-9",
+      "publication_date": "2017-05-13",
+      "cited_by_count": 16,
+      "authors": [
+        "Robby B. Manrique",
+        "Joaquin Lorenzo Moreno",
+        "Al Rey Villagracia",
+        "Aristotle T. Ubando",
+        "Hideaki Kasai",
+        "Nelson Arboleda",
+        "Melanie Yadao David",
+        "Alvin B. Culaba"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Effects of salinity on the CO2 permeation across lipid bilayer for microalgae biofixation: a molecular dynamics study",
+      "scopus_doi": "10.1007/s10811-017-1156-9",
+      "scopus_export_citations": 14
+    },
+    {
+      "openalex_id": "https://openalex.org/W2624116859",
+      "title": "Tapioca Starch Based Green Nanocomposites with Environmental Friendly Cross-linker",
+      "doi": "10.3303/cet1756078",
+      "publication_date": "2017-03-01",
+      "cited_by_count": 16,
+      "authors": [
+        "Wei Tieng Owi",
+        "O.H. Lin",
+        "S.T. Sam",
+        "Al Rey Villagracia",
+        "Gil Nonato C. Santos"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Tapioca starch based green nanocomposites with environmental friendly cross-linker",
+      "scopus_doi": "10.3303/CET1756078",
+      "scopus_export_citations": 15
+    },
+    {
+      "openalex_id": "https://openalex.org/W3011324857",
+      "title": "Structures and UV resistance of Ag/SnO2 nanocomposite materials synthesized by horizontal vapor phase growth for coating applications",
+      "doi": "10.1016/j.jmrt.2020.03.001",
+      "publication_date": "2020-03-11",
+      "cited_by_count": 16,
+      "authors": [
+        "Eduardo B. Tibayan",
+        "Muhammad Akhsin Muflikhun",
+        "Al Rey Villagracia",
+        "Vipin Kumar",
+        "Gil Nonato C. Santos"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Structures and UV resistance of Ag/SnO2 nanocomposite materials synthesized by horizontal vapor phase growth for coating applications",
+      "scopus_doi": "10.1016/j.jmrt.2020.03.001",
+      "scopus_export_citations": 12
+    },
+    {
+      "openalex_id": "https://openalex.org/W3035824416",
+      "title": "Chemical reactivity and bioactivity properties of pyrazinamide analogs of acetylsalicylic acid and salicylic acid using conceptual density functional theory",
+      "doi": "10.1016/j.heliyon.2020.e04239",
+      "publication_date": "2020-06-01",
+      "cited_by_count": 15,
+      "authors": [
+        "Al Rey Villagracia",
+        "Hui Lin Ong",
+        "Faith Marie Lagua",
+        "Glenn V. Alea"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Chemical reactivity and bioactivity properties of pyrazinamide analogs of acetylsalicylic acid and salicylic acid using conceptual density functional theory",
+      "scopus_doi": "10.1016/j.heliyon.2020.e04239",
+      "scopus_export_citations": 11
+    },
+    {
+      "openalex_id": "https://openalex.org/W2490907673",
+      "title": "Effects of polypropylene methyl polyhedral oligomeric silsesquioxanes and polypropylene-grafted maleic anhydride compatibilizers on the properties of palm kernel shell reinforced polypropylene biocomposites",
+      "doi": "10.1590/0104-1428.2038",
+      "publication_date": "2016-08-04",
+      "cited_by_count": 14,
+      "authors": [
+        "Muhammad Safwan Mohaiyiddin",
+        "Ong Hui Lin",
+        "Hazizan Md Akil",
+        "Toh Guat Yee",
+        "N.A. Nik Nur Azza",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Effects of polypropylene methyl polyhedral oligomeric silsesquioxanes and polypropylene-grafted maleic anhydride compatibilizers on the properties of palm kernel shell reinforced polypropylene biocomposites",
+      "scopus_doi": "10.1590/0104-1428.2038",
+      "scopus_export_citations": 12
+    },
+    {
+      "openalex_id": "https://openalex.org/W2001296836",
+      "title": "Effect of compatibiliser on the accelerated weathering performance of polypropylene–silica nanocomposites",
+      "doi": "10.1179/1432891714z.000000000993",
+      "publication_date": "2014-12-05",
+      "cited_by_count": 12,
+      "authors": [
+        "M.K. Anis Sofiah",
+        "O. H. Lin",
+        "Hazizan Md Akil",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Effect of compatibiliser on the accelerated weathering performance of polypropylene-silica nanocomposites",
+      "scopus_doi": "10.1179/1432891714Z.000000000993",
+      "scopus_export_citations": 8
+    },
+    {
+      "openalex_id": "https://openalex.org/W2560321973",
+      "title": "Effects of Stearic Acid on Tensile, Morphological and Thermal Analysis of Polypropylene (PP)/Dolomite (Dol) Composites",
+      "doi": "",
+      "publication_date": "2016-01-01",
+      "cited_by_count": 11,
+      "authors": [
+        "N.A. Nik Nur Azza",
+        "Hui Lin Ong",
+        "Hazizan Md Akil",
+        "Andrei Victor Sandu",
+        "Al Rey Villagracia",
+        "Gil Nonato C. Santos"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Effects of stearic acid on tensile, morphological and thermal analysis of polypropylene (PP)/dolomite (DOL) composites",
+      "scopus_doi": "",
+      "scopus_export_citations": 10
+    },
+    {
+      "openalex_id": "https://openalex.org/W2612185881",
+      "title": "Negative differential resistance in polymer tunnel diodes using atomic layer deposited, TiO2 tunneling barriers at various deposition temperatures",
+      "doi": "10.1016/j.orgel.2017.05.015",
+      "publication_date": "2017-05-11",
+      "cited_by_count": 11,
+      "authors": [
+        "Jeremy Guttman",
+        "Conner Chambers",
+        "Al Rey Villagracia",
+        "Gil Nonato C. Santos",
+        "Paul R. Berger"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Negative differential resistance in polymer tunnel diodes using atomic layer deposited, TiO2 tunneling barriers at various deposition temperatures",
+      "scopus_doi": "10.1016/j.orgel.2017.05.015",
+      "scopus_export_citations": 8
+    },
+    {
+      "openalex_id": "https://openalex.org/W4401643338",
+      "title": "Bio-based nanomaterials and their biomedical applications: a short review",
+      "doi": "10.15625/2525-2518/19824",
+      "publication_date": "2024-08-16",
+      "cited_by_count": 5,
+      "authors": [
+        "Nur Atirah Afifah Sezali",
+        "Hui Lin Ong",
+        "Al Rey Villagracia",
+        "Tuan‐Dung Hoang"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Bio-based nanomaterials and their biomedical applications: a short review",
+      "scopus_doi": "10.15625/2525-2518/19824",
+      "scopus_export_citations": 0
+    },
+    {
+      "openalex_id": "https://openalex.org/W2533474028",
+      "title": "Molecular dynamics study on the effects of varying temperature and pressure on phosphatidylcholine lipids for microalgae drying",
+      "doi": "10.1109/hnicem.2014.7016255",
+      "publication_date": "2014-11-01",
+      "cited_by_count": 7,
+      "authors": [
+        "Melsa Rose D. Ducut",
+        "Al Rey Villagracia",
+        "Jennifer Corpuz",
+        "Nelson Arboleda",
+        "Melanie Yadao David",
+        "Robby B. Manrique",
+        "Aristotle T. Ubando",
+        "Alvin B. Culaba"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Molecular dynamics study on the effects of varying temperature and pressure on phosphatidylcholine lipids for microalgae drying",
+      "scopus_doi": "10.1109/HNICEM.2014.7016255",
+      "scopus_export_citations": 7
+    },
+    {
+      "openalex_id": "https://openalex.org/W4390670579",
+      "title": "An in silico analysis of the interaction of marine sponge-derived bioactive compounds with type 2 diabetes mellitus targets DPP-4 and PTP1B",
+      "doi": "10.1080/07391102.2024.2301751",
+      "publication_date": "2024-01-08",
+      "cited_by_count": 4,
+      "authors": [
+        "Jillian Dominique P. Roxas",
+        "Maria Angela D. San Juan",
+        "Al Rey Villagracia",
+        "Rafael Atillo Espiritu"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "An in silico analysis of the interaction of marine sponge-derived bioactive compounds with type 2 diabetes mellitus targets DPP-4 and PTP1B",
+      "scopus_doi": "10.1080/07391102.2024.2301751",
+      "scopus_export_citations": 1
+    },
+    {
+      "openalex_id": "https://openalex.org/W4400686371",
+      "title": "First-principles calculation of monolayer PdSe2 with Se and Pd vacancy and its effect on quantum capacitance",
+      "doi": "10.1088/1755-1315/1372/1/012007",
+      "publication_date": "2024-07-01",
+      "cited_by_count": 4,
+      "authors": [
+        "Karla Paz",
+        "Al Rey Villagracia",
+        "Melanie Yadao David"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "First-principles calculation of monolayer PdSe2with Se and Pd vacancy and its effect on quantum capacitance",
+      "scopus_doi": "10.1088/1755-1315/1372/1/012007",
+      "scopus_export_citations": 2
+    },
+    {
+      "openalex_id": "https://openalex.org/W4400686680",
+      "title": "A comprehensive bibliometric review and analysis on the evolution of nanotube-based hydrogen storage materials via DFT simulations",
+      "doi": "10.1088/1755-1315/1372/1/012098",
+      "publication_date": "2024-07-01",
+      "cited_by_count": 4,
+      "authors": [
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "A comprehensive bibliometric review and analysis on the evolution of nanotube-based hydrogen storage materials via DFT simulations",
+      "scopus_doi": "10.1088/1755-1315/1372/1/012098",
+      "scopus_export_citations": 0
+    },
+    {
+      "openalex_id": "https://openalex.org/W4411065349",
+      "title": "First-principles calculation of monolayer PdSe2 doped with Zn via single atom substitution and its effect on quantum capacitance",
+      "doi": "10.1088/1755-1315/1500/1/012001",
+      "publication_date": "2025-05-01",
+      "cited_by_count": 1,
+      "authors": [
+        "Karla Paz",
+        "Melanie Yadao David",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "First-principles calculation of monolayer PdSe2 doped with Zn via single atom substitution and its effect on quantum capacitance",
+      "scopus_doi": "10.1088/1755-1315/1500/1/012001",
+      "scopus_export_citations": 0
+    },
+    {
+      "openalex_id": "https://openalex.org/W3016211377",
+      "title": "Hydrogen adsorption on calcium-decorated planar aluminene using density functional theory",
+      "doi": "10.1088/1755-1315/463/1/012104",
+      "publication_date": "2020-03-01",
+      "cited_by_count": 7,
+      "authors": [
+        "Dhan Shemaiah Bayasen",
+        "Al Rey Villagracia",
+        "Gian Ross Pedrosa",
+        "Hsin Lin",
+        "Hui Lin Ong",
+        "Melanie Yadao David",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Hydrogen adsorption on calcium-decorated planar aluminene using density functional theory",
+      "scopus_doi": "10.1088/1755-1315/463/1/012104",
+      "scopus_export_citations": 6
+    },
+    {
+      "openalex_id": "https://openalex.org/W4285217271",
+      "title": "Unit operations applied to drying microalgal biomass",
+      "doi": "10.1016/b978-0-323-90971-6.00006-1",
+      "publication_date": "2022-01-01",
+      "cited_by_count": 6,
+      "authors": [
+        "Al Rey Villagracia",
+        "Hui Lin Ong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Unit operations applied to drying microalgal biomass",
+      "scopus_doi": "10.1016/B978-0-323-90971-6.00006-1",
+      "scopus_export_citations": 3
+    },
+    {
+      "openalex_id": "https://openalex.org/W3015367918",
+      "title": "First principles investigation on the nitrogen-doped planar aluminene for hydrogen storage application",
+      "doi": "10.1088/1755-1315/463/1/012103",
+      "publication_date": "2020-03-01",
+      "cited_by_count": 6,
+      "authors": [
+        "Gian Ross Pedrosa",
+        "Al Rey Villagracia",
+        "Dhan Shemaiah Bayasen",
+        "H Lin",
+        "Hui Lin Ong",
+        "Melanie Yadao David",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "First principles investigation on the nitrogen-doped planar aluminene for hydrogen storage application",
+      "scopus_doi": "10.1088/1755-1315/463/1/012103",
+      "scopus_export_citations": 5
+    },
+    {
+      "openalex_id": "https://openalex.org/W2768927822",
+      "title": "Tailoring the Chemical and Structural Properties of Graphene Oxide Nanoplatelets Synthesised at Room Temperature with Different Processing Times",
+      "doi": "10.21315/jps2017.28.3.2",
+      "publication_date": "2017-11-15",
+      "cited_by_count": 5,
+      "authors": [
+        "Toh Guat Yee",
+        "Ong Hui Lin",
+        "Lim Hong Ngee",
+        "Huang Nay Ming",
+        "Hazizan Md Akil",
+        "Al Rey Villagracia",
+        "Gil Nonato C. Santos",
+        "Lee Hooi Ling"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Tailoring the chemical and structural properties of graphene oxide nanoplatelets synthesised at room temperature with different processing times",
+      "scopus_doi": "10.21315/jps2017.28.3.2",
+      "scopus_export_citations": 5
+    },
+    {
+      "openalex_id": "https://openalex.org/W4386320978",
+      "title": "Preparation and Characterization of Cellulose Acetate from Rice Straw",
+      "doi": "10.1007/978-981-99-1695-5_36",
+      "publication_date": "2023-09-01",
+      "cited_by_count": 4,
+      "authors": [
+        "Nur Atirah Afifah Sezali",
+        "Hui Lin Ong",
+        "Mohd Hanif Mohd Pisal",
+        "Nora Jullok",
+        "Maria Carla Manzano",
+        "Al Rey Villagracia",
+        "Ruey‐an Doong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Preparation and Characterization of Cellulose Acetate from Rice Straw",
+      "scopus_doi": "10.1007/978-981-99-1695-5_36",
+      "scopus_export_citations": 2
+    },
+    {
+      "openalex_id": "https://openalex.org/W4404615844",
+      "title": "Conventional drying methods to algal biomass: Their applications and recent advances",
+      "doi": "10.1016/b978-0-443-14059-4.00013-1",
+      "publication_date": "2024-11-22",
+      "cited_by_count": 3,
+      "authors": [
+        "Al Rey Villagracia",
+        "Hui Lin Ong",
+        "Alvin B. Culaba",
+        "Joel L. Cuello"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Conventional drying methods to algal biomass: Their applications and recent advances",
+      "scopus_doi": "10.1016/B978-0-443-14059-4.00013-1",
+      "scopus_export_citations": 0
+    },
+    {
+      "openalex_id": "https://openalex.org/W2921285848",
+      "title": "Density Functional Theory-based modeling and calculations of a polyamide molecular unit for studying forward-osmosis-dewatering of microalgae",
+      "doi": "10.1109/hnicem.2018.8666436",
+      "publication_date": "2018-11-01",
+      "cited_by_count": 5,
+      "authors": [
+        "Jester N. Itliong",
+        "Kurt Irvin M. Rojas",
+        "Aristotle T. Ubando",
+        "Wei‐Hsin Chen",
+        "Al Rey Villagracia",
+        "Melanie Yadao David",
+        "Alvin B. Culaba",
+        "Hui Lin Ong",
+        "Joaquin Lorenzo V. Moreno",
+        "Robby B. Manrique",
+        "Jo‐Shu Chang",
+        "Hideaki Kasai",
+        "Gian Paolo O. Bernardo",
+        "Allan Abraham B. Padama",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Density functional theory-based modeling and calculations of a polyamide molecular unit for studying forward-osmosis-dewatering of microalgae",
+      "scopus_doi": "10.1109/HNICEM.2018.8666436",
+      "scopus_export_citations": 3
+    },
+    {
+      "openalex_id": "https://openalex.org/W4226318990",
+      "title": "The Relationship Between Economic Growth and Public Spending of the Philippines during the COVID-19 Pandemic",
+      "doi": "10.2139/ssrn.4059421",
+      "publication_date": "2022-01-01",
+      "cited_by_count": 5,
+      "authors": [
+        "Marvin Jericho Castillo",
+        "Dylan Marcus T. Ordoñez",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W3015884454",
+      "title": "Density functional theory investigation on hydrogen adsorption on buckled aluminene",
+      "doi": "10.1088/1755-1315/463/1/012105",
+      "publication_date": "2020-03-01",
+      "cited_by_count": 5,
+      "authors": [
+        "Al Rey Villagracia",
+        "Hui Lin Ong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Density functional theory investigation on hydrogen adsorption on buckled aluminene",
+      "scopus_doi": "10.1088/1755-1315/463/1/012105",
+      "scopus_export_citations": 3
+    },
+    {
+      "openalex_id": "https://openalex.org/W2736653241",
+      "title": "A comparative study of green composites based on tapioca starch and celluloses",
+      "doi": "10.1063/1.4993361",
+      "publication_date": "2017-01-01",
+      "cited_by_count": 4,
+      "authors": [
+        "Wei Tieng Owi",
+        "Ong Hui Lin",
+        "Sung Ting Sam",
+        "Kwok‐Mern Chin",
+        "Al Rey Villagracia",
+        "Gil Nonato C. Santos",
+        "Hazizan Md Akil"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "A comparative study of green composites based on tapioca starch and celluloses",
+      "scopus_doi": "10.1063/1.4993361",
+      "scopus_export_citations": 3
+    },
+    {
+      "openalex_id": "https://openalex.org/W2785997138",
+      "title": "Course-grained molecular dynamics investigation on the effects of uniform electric field on DPPC lipid bilayer: With and without vacuum space",
+      "doi": "10.1109/hnicem.2017.8269445",
+      "publication_date": "2017-12-01",
+      "cited_by_count": 4,
+      "authors": [
+        "John Isaac Enriquez",
+        "Al Rey Villagracia",
+        "Joaquin Lorenzo Moreno",
+        "Nelson Arboleda",
+        "Melanie Yadao David",
+        "Aristotle T. Ubando",
+        "Hui Lin Ong",
+        "Alvin B. Culaba",
+        "Joel L. Cuello"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Course-grained molecular dynamics investigation on the effects of uniform electric field on DPPC lipid bilayer: With and without vacuum space",
+      "scopus_doi": "10.1109/HNICEM.2017.8269445",
+      "scopus_export_citations": 2
+    },
+    {
+      "openalex_id": "https://openalex.org/W4381854868",
+      "title": "First principles study on copper passivated armchair graphene nanoribbon for a supercapacitor electrode material",
+      "doi": "10.1016/j.electacta.2023.142753",
+      "publication_date": "2023-06-24",
+      "cited_by_count": 3,
+      "authors": [
+        "Kyle Alfred C. Paz",
+        "Al Rey Villagracia",
+        "Melanie Yadao David"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "First principles study on copper passivated armchair graphene nanoribbon for a supercapacitor electrode material",
+      "scopus_doi": "10.1016/j.electacta.2023.142753",
+      "scopus_export_citations": 2
+    },
+    {
+      "openalex_id": "https://openalex.org/W4287847623",
+      "title": "First principles investigation on the hydrogen adsorption on planar aluminene with boron, carbon, and nitrogen as impurities",
+      "doi": "10.1080/00268976.2022.2086182",
+      "publication_date": "2022-06-09",
+      "cited_by_count": 4,
+      "authors": [
+        "Al Rey Villagracia",
+        "Gian Ross Pedrosa",
+        "Hui Lin Ong",
+        "Hsin Lin",
+        "Melanie Yadao David",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "First principles investigation on the hydrogen adsorption on planar aluminene with boron, carbon, and nitrogen as impurities",
+      "scopus_doi": "10.1080/00268976.2022.2086182",
+      "scopus_export_citations": 4
+    },
+    {
+      "openalex_id": "https://openalex.org/W4206621349",
+      "title": "Conversion of Agricultural Wastes into Biochar and Its Characteristics",
+      "doi": "10.1007/978-981-16-4059-9_12",
+      "publication_date": "2021-01-01",
+      "cited_by_count": 3,
+      "authors": [
+        "Shardul R. Narde",
+        "Neelancherry Remya",
+        "Hui Lin Ong",
+        "Al Rey Villagracia",
+        "Michelle S. Carbonell",
+        "Yit Hong Choo"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Conversion of Agricultural Wastes into Biochar and Its Characteristics",
+      "scopus_doi": "10.1007/978-981-16-4059-9_12",
+      "scopus_export_citations": 1
+    },
+    {
+      "openalex_id": "https://openalex.org/W4293767826",
+      "title": "Titanium-Decorated Planar Aluminene for Hydrogen Storage Using Density Functional Theory",
+      "doi": "10.4028/p-pa62um",
+      "publication_date": "2022-08-31",
+      "cited_by_count": 3,
+      "authors": [
+        "Gian Ross Pedrosa",
+        "Al Rey Villagracia",
+        "Francis Emralino",
+        "Hui Lin Ong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Titanium-Decorated Planar Aluminene for Hydrogen Storage Using Density Functional Theory",
+      "scopus_doi": "10.4028/p-pa62um",
+      "scopus_export_citations": 2
+    },
+    {
+      "openalex_id": "https://openalex.org/W4387411743",
+      "title": "Horizontally Stacked Pristine and Li-Doped C12 Carbyne Ring as Hydrogen Storage Materials: A DFT Study",
+      "doi": "10.1109/icrera59003.2023.10269425",
+      "publication_date": "2023-08-29",
+      "cited_by_count": 2,
+      "authors": [
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Horizontally Stacked Pristine and Li-Doped C12 Carbyne Ring as Hydrogen Storage Materials: A DFT Study",
+      "scopus_doi": "10.1109/ICRERA59003.2023.10269425",
+      "scopus_export_citations": 2
+    },
+    {
+      "openalex_id": "https://openalex.org/W2786559643",
+      "title": "Co2 transport from flue gas emission across the lipid membrane for microalgae biofixation",
+      "doi": "10.1109/hnicem.2017.8269420",
+      "publication_date": "2017-12-01",
+      "cited_by_count": 2,
+      "authors": [
+        "Robby B. Manrique",
+        "Aristotle T. Ubando",
+        "Alvin B. Culaba",
+        "Al Rey Villagracia",
+        "Melanie Yadao David",
+        "Nelson Arboleda",
+        "Hideaki Kasai"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Co2 transport from flue gas emission across the lipid membrane for microalgae biofixation",
+      "scopus_doi": "10.1109/HNICEM.2017.8269420",
+      "scopus_export_citations": 3
+    },
+    {
+      "openalex_id": "https://openalex.org/W2954224983",
+      "title": "Investigation on water adsorption on 3-crosslinked circular polyacrylamide membrane using ab initio, molecular dynamics and monte carlo calculations for dewatering microalgae",
+      "doi": "10.1088/1755-1315/268/1/012144",
+      "publication_date": "2019-06-01",
+      "cited_by_count": 2,
+      "authors": [
+        "Al Rey Villagracia",
+        "Melanie Yadao David",
+        "Nelson Arboleda",
+        "Hui Lin Ong",
+        "Ruey‐an Doong",
+        "Alvin B. Culaba",
+        "Jo‐Shu Chang",
+        "W Chen"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Investigation on water adsorption on 3-crosslinked circular polyacrylamide membrane using ab initio, molecular dynamics and monte carlo calculations for dewatering microalgae",
+      "scopus_doi": "10.1088/1755-1315/268/1/012144",
+      "scopus_export_citations": 2
+    },
+    {
+      "openalex_id": "https://openalex.org/W2501125785",
+      "title": "Corrigendum to “Hydrogen adsorption on pristine, defected, and 3d-block transition metal-doped penta-graphene” [Int J Hydrogen Energy 41 (2016) 12157–12166]",
+      "doi": "10.1016/j.ijhydene.2016.07.064",
+      "publication_date": "2016-07-28",
+      "cited_by_count": 1,
+      "authors": [
+        "John Isaac Enriquez",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Erratum: Corrigendum to “Hydrogen adsorption on pristine, defected, and 3d-block transition metal-doped penta-graphene” [Int J Hydrogen Energy 41 (2016) 12157–12166] (International Journal of Hydrogen Energy (2016) 41(34) (15399–15410) (S0360319915314956) (10.1016/j.ijhydene.2016.06.035))",
+      "scopus_doi": "10.1016/j.ijhydene.2016.07.064",
+      "scopus_export_citations": 1
+    },
+    {
+      "openalex_id": "https://openalex.org/W3165117668",
+      "title": "Spin-polarized Density Functional Theory on Iron-decorated Planar Aluminene Systems for Hydrogen Storage",
+      "doi": "10.1088/1755-1315/765/1/012056",
+      "publication_date": "2021-05-01",
+      "cited_by_count": 2,
+      "authors": [
+        "Al Rey Villagracia",
+        "Hui Lin Ong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Spin-polarized density functional theory on iron-decorated planar aluminene systems for hydrogen storage",
+      "scopus_doi": "10.1088/1755-1315/765/1/012056",
+      "scopus_export_citations": 2
+    },
+    {
+      "openalex_id": "https://openalex.org/W4226282573",
+      "title": "On the Impact of Oil Prices on the Philippines’ GDP Per Capita: Solow Swan Growth Model and Correlation",
+      "doi": "10.2139/ssrn.4059430",
+      "publication_date": "2022-01-01",
+      "cited_by_count": 2,
+      "authors": [
+        "Kiona Moria Aguana",
+        "Nadine Grace Caido",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W4400686544",
+      "title": "Hydrogen adsorption on titanium-decorated carbyne C12 ring: a DFT study",
+      "doi": "10.1088/1755-1315/1372/1/012099",
+      "publication_date": "2024-07-01",
+      "cited_by_count": 1,
+      "authors": [
+        "Gian Ross Pedrosa",
+        "Hui Lin Ong",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Hydrogen adsorption on titanium-decorated carbyne C12ring: A DFT study",
+      "scopus_doi": "10.1088/1755-1315/1372/1/012099",
+      "scopus_export_citations": 1
+    },
+    {
+      "openalex_id": "https://openalex.org/W4402589387",
+      "title": "In Silico Evaluation of the Interaction of Marine-derived Bioactive Compounds against Heme-oxygenase 1 – a Putative Ferroptosis Target",
+      "doi": "10.56899/153.03.08",
+      "publication_date": "2024-05-14",
+      "cited_by_count": 1,
+      "authors": [
+        "Maria Angela San Juan",
+        "Jillian Dominique P. Roxas",
+        "Al Rey Villagracia",
+        "Rafael Atillo Espiritu"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "In Silico Evaluation of the Interaction of Marine-derived Bioactive Compounds against Heme-oxygenase 1 – a Putative Ferroptosis Target",
+      "scopus_doi": "",
+      "scopus_export_citations": 0
+    },
+    {
+      "openalex_id": "https://openalex.org/W2786211317",
+      "title": "Effect of structural and dynamical properties of lipid bilayer on water permeation studied using course-grained molecular dynamics simulation",
+      "doi": "10.1109/hnicem.2017.8269455",
+      "publication_date": "2017-12-01",
+      "cited_by_count": 1,
+      "authors": [
+        "John Isaac Enriquez",
+        "Al Rey Villagracia",
+        "Joaquin Lorenzo Moreno",
+        "Nelson Arboleda",
+        "Melanie Yadao David",
+        "Aristotle T. Ubando",
+        "Alvin B. Culaba",
+        "Joel L. Cuello"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Effect of structural and dynamical properties of lipid bilayer on water permeation studied using course-grained molecular dynamics simulation",
+      "scopus_doi": "10.1109/HNICEM.2017.8269455",
+      "scopus_export_citations": 3
+    },
+    {
+      "openalex_id": "https://openalex.org/W4386320942",
+      "title": "Energy Efficiency of Briquettes from Queen Pineapple (Ananas Comosus [Linn.] Merr.) Wastes Using Three Organic Binders",
+      "doi": "10.1007/978-981-99-1695-5_11",
+      "publication_date": "2023-09-01",
+      "cited_by_count": 1,
+      "authors": [
+        "Michelle S. Carbonell",
+        "Al Rey Villagracia",
+        "Hui Lin Ong",
+        "Ma. Kathrina M. Pobre"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Energy Efficiency of Briquettes from Queen Pineapple (Ananas Comosus [Linn.] Merr.) Wastes Using Three Organic Binders",
+      "scopus_doi": "10.1007/978-981-99-1695-5_11",
+      "scopus_export_citations": 1
+    },
+    {
+      "openalex_id": "https://openalex.org/W2921582527",
+      "title": "Effect of Mesoporous Nanoparticles from LCD Glass Panels Waste toward Polypropylene Based Hybrid Composites",
+      "doi": "10.1109/hnicem.2018.8666336",
+      "publication_date": "2018-11-01",
+      "cited_by_count": 1,
+      "authors": [
+        "Hui Lin Ong",
+        "Toh Guat Yee",
+        "Al Rey Villagracia",
+        "Cheng-Kuo Tsai",
+        "Nelson Arboleda",
+        "Alvin B. Culaba",
+        "Maria Carla Manzano",
+        "Ruey‐an Doong",
+        "Gil Nonato C. Santos",
+        "Melanie Yadao David"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Effect of mesoporous nanoparticles from LCD glass panels waste toward polypropylene based hybrid composites",
+      "scopus_doi": "10.1109/HNICEM.2018.8666336",
+      "scopus_export_citations": 1
+    },
+    {
+      "openalex_id": "https://openalex.org/W3017986152",
+      "title": "Elastic Properties of B, C, N-decorated on Planar Aluminene using Density Functional Theory",
+      "doi": "10.1109/hnicem48295.2019.9072868",
+      "publication_date": "2019-11-01",
+      "cited_by_count": 1,
+      "authors": [
+        "Al Rey Villagracia",
+        "Gian Ross Pedrosa",
+        "Dhan Shemaiah Bayasen",
+        "Audrey Rillera",
+        "Hui Lin Ong",
+        "Alvin B. Culaba",
+        "Melanie Yadao David",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Elastic Properties of B, C, N-decorated on Planar Aluminene using Density Functional Theory",
+      "scopus_doi": "10.1109/HNICEM48295.2019.9072868",
+      "scopus_export_citations": 2
+    },
+    {
+      "openalex_id": "https://openalex.org/W3018600246",
+      "title": "First Principles Investigation on the Elastic Properties of Mg, Ca, K-decorated Planar Aluminene",
+      "doi": "10.1109/hnicem48295.2019.9073435",
+      "publication_date": "2019-11-01",
+      "cited_by_count": 1,
+      "authors": [
+        "Al Rey Villagracia",
+        "Dhan Shemaiah Bayasen",
+        "Gian Ross Pedrosa",
+        "Audrey Rillera",
+        "Hui Lin Ong",
+        "Alvin B. Culaba",
+        "Melanie Yadao David",
+        "Nelson Arboleda"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "First Principles Investigation on the Elastic Properties of Mg, Ca, K-decorated Planar Aluminene",
+      "scopus_doi": "10.1109/HNICEM48295.2019.9073435",
+      "scopus_export_citations": 1
+    },
+    {
+      "openalex_id": "https://openalex.org/W3196263292",
+      "title": "Dewatering of Nannochloropsis Sp Via Forward Osmosis: A Molecular Dynamics Study",
+      "doi": "10.2139/ssrn.3607811",
+      "publication_date": "2020-01-01",
+      "cited_by_count": 1,
+      "authors": [
+        "Robby B. Manrique",
+        "Aristotle T. Ubando",
+        "Melanie Yadao David",
+        "Nelson Arboleda",
+        "Al Rey Villagracia",
+        "Jo‐Shu Chang",
+        "Wei‐Hsin Chen",
+        "Alvin B. Culaba"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W3164860067",
+      "title": "Flexural and thermal properties of biocomposites from Cerbera manghas L. and polypropylene",
+      "doi": "10.1088/1755-1315/765/1/012050",
+      "publication_date": "2021-05-01",
+      "cited_by_count": 1,
+      "authors": [
+        "Hui Lin Ong",
+        "Ka-Wei Kam",
+        "A M Islam",
+        "Liza Bautista-Patacsil",
+        "Al Rey Villagracia"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Flexural and thermal properties of biocomposites from Cerbera manghas L. And polypropylene",
+      "scopus_doi": "10.1088/1755-1315/765/1/012050",
+      "scopus_export_citations": 1
+    },
+    {
+      "openalex_id": "https://openalex.org/W2554757602",
+      "title": "A Course-Grain Molecular Dynamics Simulation Study on the effects of varying amount of NaCl on dioleoyl-phosphatidylcholine (DOPC) and dipalmitoyl-phosphatidylcholine (DPPC) Lipid Bilayers",
+      "doi": "",
+      "publication_date": "2015-01-01",
+      "cited_by_count": 0,
+      "authors": [
+        "Juzzel Ian",
+        "B. Zerrudo",
+        "Hui Lin Ong",
+        "Al Rey Villagracia",
+        "Aristotle T. Ubando",
+        "Melanie Yadao David",
+        "Nelson Arboleda",
+        "Alvin B. Culaba",
+        "Hideaki Kasai",
+        "Binan Laguna"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W3018361563",
+      "title": "H2O Absorptivity on a Fully 4-crosslinked Polyacrylamide Membrane via Density Functional Theory and Monte Carlo Calculations for Draw Solution Recovery in Forward Osmosis",
+      "doi": "10.1109/hnicem48295.2019.9072782",
+      "publication_date": "2019-11-01",
+      "cited_by_count": 0,
+      "authors": [
+        "Jester N. Itliong",
+        "Al Rey Villagracia",
+        "Hui Lin Ong",
+        "Melanie Yadao David",
+        "Nelson Arboleda",
+        "Alvin B. Culaba"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "H2O Absorptivity on a Fully 4-crosslinked Polyacrylamide Membrane via Density Functional Theory and Monte Carlo Calculations for Draw Solution Recovery in Forward Osmosis",
+      "scopus_doi": "10.1109/HNICEM48295.2019.9072782",
+      "scopus_export_citations": 0
+    },
+    {
+      "openalex_id": "https://openalex.org/W4386320909",
+      "title": "Green Synthesis and Characterization of Graphene Quantum Dots from Key Lime Juice",
+      "doi": "10.1007/978-981-99-1695-5_37",
+      "publication_date": "2023-09-01",
+      "cited_by_count": 0,
+      "authors": [
+        "Nur Atirah Afifah Sezali",
+        "Siew Suan Ng",
+        "Hui Lin Ong",
+        "Mohd Hanif Mohd Pisal",
+        "Al Rey Villagracia",
+        "Ruey‐an Doong"
+      ],
+      "classification": "Scopus match",
+      "scopus_title": "Green Synthesis and Characterization of Graphene Quantum Dots from Key Lime Juice",
+      "scopus_doi": "10.1007/978-981-99-1695-5_37",
+      "scopus_export_citations": 0
+    },
+    {
+      "openalex_id": "https://openalex.org/W4394089404",
+      "title": "An in silico analysis of the interaction of marine sponge-derived bioactive compounds with type 2 diabetes mellitus targets DPP-4 and PTP1B",
+      "doi": "10.6084/m9.figshare.24961156",
+      "publication_date": "2024-01-01",
+      "cited_by_count": 0,
+      "authors": [
+        "Jillian Dominique P. Roxas",
+        "Maria Angela D. San Juan",
+        "Al Rey Villagracia",
+        "Rafael Atillo Espiritu"
+      ],
+      "classification": "Repository version",
+      "scopus_title": "An in silico analysis of the interaction of marine sponge-derived bioactive compounds with type 2 diabetes mellitus targets DPP-4 and PTP1B",
+      "scopus_doi": "10.1080/07391102.2024.2301751",
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W4394450842",
+      "title": "First principles investigation on the hydrogen adsorption on planar aluminene with boron, carbon, and nitrogen as impurities",
+      "doi": "10.6084/m9.figshare.20037192",
+      "publication_date": "2022-01-01",
+      "cited_by_count": 0,
+      "authors": [
+        "Al Rey Villagracia",
+        "Gian Ross Pedrosa",
+        "Hui Lin Ong",
+        "Hsin Lin",
+        "Melanie Yadao David",
+        "Nelson Arboleda"
+      ],
+      "classification": "Repository version",
+      "scopus_title": "First principles investigation on the hydrogen adsorption on planar aluminene with boron, carbon, and nitrogen as impurities",
+      "scopus_doi": "10.1080/00268976.2022.2086182",
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W4401697748",
+      "title": "Effects of Concentration and Surface Termination on the Workfunction of Ti3C2X2 MXene (X=F,Cl,O,OH)",
+      "doi": "10.1149/ma2024-0112981mtgabs",
+      "publication_date": "2024-08-09",
+      "cited_by_count": 0,
+      "authors": [
+        "Al Rey Villagracia",
+        "Francis Emralino",
+        "Hui Lin Ong",
+        "Ruey‐an Doong"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W4409953900",
+      "title": "Meta GGA Calculations of the Optical and Electronic Properties of Pristine and N-doped Pentagraphene",
+      "doi": "10.1007/978-3-031-84809-4_12",
+      "publication_date": "2025-04-29",
+      "cited_by_count": 0,
+      "authors": [
+        "Al Rey Villagracia",
+        "Hui Lin Ong"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W7131093206",
+      "title": "A strategic roadmap for hydrogen integration in smart cities: A PRISMA-based approach to inclusive, scalable, and data-driven deployment",
+      "doi": "10.1088/1755-1315/1587/1/012013",
+      "publication_date": "2026-02-01",
+      "cited_by_count": 0,
+      "authors": [
+        "Al Rey Villagracia",
+        "Alvin B. Culaba"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W7241981756",
+      "title": "Optical inverse geometry of a gravitationally decoupled black hole folds, mass calibration, and hair identifiability",
+      "doi": "10.21203/rs.3.rs-11934130/v1",
+      "publication_date": "2026-12-01",
+      "cited_by_count": 0,
+      "authors": [
+        "Al Rey Villagracia"
+      ],
+      "classification": "Additional record",
+      "scopus_title": null,
+      "scopus_doi": null,
+      "scopus_export_citations": null
+    }
+  ]
+}
