@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Al Rey Villagracia, PhD | Research & Data Science</title>
+    <meta name="description" content="Explore the research, data science projects, professional credentials and portfolio of Al Rey Villagracia, PhD." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5S1KRCJB2B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-5S1KRCJB2B');
+    </script>
+  </head>
+  <body>
+    <style>
+      .logo p {
+        font-size: 18px; /* Adjust the font size as needed */
+      }
+    </style>
+    
+    <nav id="desktop-nav">
+      <div class="logo">Al Rey Villagracia, PhD
+        <p>Data & Research Scientist </p>
+        <p>MATLAB, SQL, Python, R, Excel w/ Visual Basic </p>
+        <p>"Turning Complex Data into Practical Everyday Insights" </p>  </div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">Al Rey Villagracia</div>
+      <div class="hamburger-menu">
+        <button type="button" class="hamburger-icon" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="menu-links" id="mobile-menu">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#certifications" onclick="toggleMenu()">Certifications</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="./assets/Profile_pic.png" alt="Al Rey Villagracia profile picture" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm</p>
+        <h1 class="title">Al Rey Villagracia</h1>
+        <p class="section__text__p2">Data & Research Scientist</p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('./assets/AlRey.pdf')"
+          >
+            Download CV
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./classic.html#contact'">
+            Contact Info
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="window.open('https://www.linkedin.com/in/reyvillagracia/')"
+          />
+          <img
+            src="./assets/github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="window.open('https://github.com/villagraciaa')"
+          />
+          <img
+            src="./assets/coursera.png"
+            alt="My Coursera profile"
+            class="icon"
+            onclick="window.open('https://www.coursera.org/learner/alreyvillagracia')"
+          />
+          <img
+            src="./assets/msoft.jpg"
+            alt="My Microsoft Learn profile"
+            class="icon"
+            onclick="window.open('https://learn.microsoft.com/en-us/users/alreyvillagracia-2850')"
+          />
+          <img
+            src="./assets/credly.svg"
+            alt="My Credly profile"
+            class="icon"
+            onclick="window.open('https://www.credly.com/users/al-rey-villagracia.09a12ff4#badge-portfolio')"
+          />
+          <img
+            src="./assets/gscholar.png"
+            alt="Google Scholar"
+            class="icon"
+            onclick="window.open('https://scholar.google.com/citations?hl=en&user=cImC570AAAAJ&view_op=list_works&sortby=pubdate')"
+          />
+          <img
+            src="./assets/Scopus.png"
+            alt="Scopus profile"
+            class="icon"
+            onclick="window.open('https://www.scopus.com/authid/detail.uri?authorId=54892039000')"
+          />
+          <img
+            src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/89321790"
+            alt="IOP Publishing Trusted Reviewer"
+            class="icon"
+            onclick="window.open('https://accreditations.ioppublishing.org/20007b03-8ff2-40b4-b855-7a6e3f851563')"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <div class="section-container">
+        <!-- <div class="section__pic-container">
+          <img
+            src="./assets/about_pic.jpg"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div> -->
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./assets/experience.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3>Experience</h3>
+              <p>15 years <br />Professor & Data/Research Scientist</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="./assets/education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Education</h3>
+              <p>BSEd in Mathematics & BS Physics w/ spec. in Computer Applications <br />MSc  in Financial Engineering <br />PhD in Physics</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              "As an accomplished Professor, Data & Research Scientist, I bring proficiency in Python, R, and SQL, specializing in machine learning, 
+              data analysis, and cloud data management. My academic training and practical experience have prepared me to deliver insightful, 
+              data-driven solutions. I am committed to achieving high standards and enthusiastic about embracing new challenges in the field."
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./classic.html#experience'"
+      />
+    </section>
+    <section id="experience">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Experience</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">Data Scientist</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Python</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>SQL</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>MachineLearning </h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Tableau</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Excel</h3>
+                  <p>Experienced</p>
+                </div>                
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>MATLAB</h3>
+                  <p>Experienced</p>
+                </div>                
+              </article>
+              
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                  onclick="window.open('https://learn.microsoft.com/en-us/users/alreyvillagracia-2850/credentials/36580fb613ed553a')"
+                />
+                <div>
+                  <h3>Microsoft Azure</h3>
+                  <p>Beginner</p>                  
+                </div>
+              </article>
+             <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                  onclick="window.open('https://www.coursera.org/account/accomplishments/professional-cert/UUN0XK4J66M2')"
+                />
+                <div>
+                  <h3>Microsoft Power BI</h3>
+                  <p>Beginner</p>                  
+                </div>
+              </article>              
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>IBM Cognos</h3>
+                  <p>Beginner</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>R</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Visual Basic</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>              
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>FORTRAN</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>     
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>C/C++</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article> 
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Jupyter Notebook & Google Colab</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>                            
+            </div>
+          </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">Research Scientist</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Linux</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Quantum Espresso (DFT)</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>VASP (DFT)</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Git</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+                            <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>GROMACS</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+                            <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>AMBER</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>VESTA</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+
+                <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>VMD</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>              
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./classic.html#projects'"
+      />
+      <!-- <div class="publication-links" style="margin-top: 20%;"> </div> -->
+
+      <!-- <section id="publications">
+        <p class="section__text__p1">Explore My</p>
+        <h1 class="title">Publication</h1>
+        <div class="publication-links" style="margin-top: 10%;"></div>
+        <div class="publication-details-container">
+          <div class="publication-container">
+            <h2 class="publication-title">Google Scholar - List of Published Works in Reputable Journals</h2>
+            <p class="publication-description">
+              This link shows all published works.
+            </p>
+            <div class="publication-links" style="margin-top: 10%;">  </div>
+            <button
+            class="btn btn-color-2 project-btn"
+            onclick="window.open('https://scholar.google.com/citations?hl=en&user=cImC570AAAAJ&view_op=list_works&sortby=pubdate')"
+          >
+            Read me
+          </button>
+            </div>
+          </div>
+        </div>
+      </section> -->
+      
+    </section>
+    <section id="projects">
+      <p class="section__text__p1">Explore My Work</p>
+       <a href='./portfolio.html' target="_blank" rel="noopener noreferrer">
+              <h2 class="section__text__p1"> Link to Complete Portfolio </h2>          
+            </a>
+
+      <h1 class="title">Projects</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            
+            <div class="image-container">
+              <img
+                src="./assets/dataviz.jpg"
+                alt="Project 1"
+                class="project-img"
+                onclick="window.open('https://public.tableau.com/app/profile/al.rey.villagracia/viz/CustomerAnalysis_17474438008530/CustomerAnalysis')"     
+                style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://public.tableau.com/app/profile/al.rey.villagracia/viz/CustomerAnalysis_17474438008530/CustomerAnalysis' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Customer Analysis</h2>          
+            </a>
+
+            <div class="image-container">
+              <img
+                src="./assets/01auction.png"
+                alt="Project 2"
+                class="project-img"
+                onclick="window.open('https://ads-auctions.streamlit.app/')"         
+                 style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://ads-auctions.streamlit.app/' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Auction Analytics</h2>          
+            </a>
+
+            <div class="image-container">
+              <img
+                src="./assets/04spatialmovement.png"
+                alt="Project 7"
+                class="project-img"
+                onclick="window.open('https://spatial-movement-pred.streamlit.app/')"         
+                 style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://spatial-movement-pred.streamlit.app/' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Spatial Movement Analysis</h2>          
+            </a>
+
+            <div class="image-container">
+              <img
+                src="./assets/LTVProject.png"
+                alt="Project 12"
+                class="project-img"
+                onclick="window.open('https://ltv-project.streamlit.app/')"         
+                 style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://ltv-project.streamlit.app/' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Customer Lifetime Value</h2>          
+            </a> 
+            
+          </div>
+
+          <div class="details-container color-container">
+            
+            <div class="image-container">
+              <img
+                src="./assets/capm.jpg"
+                alt="Project 3"
+                class="project-img"
+                onclick="window.open('https://github.com/villagraciaa/portfolio-theory-and-asset-pricing')"     
+                style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://github.com/villagraciaa/portfolio-theory-and-asset-pricing' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Capital Asset Pricing Model</h2>          
+            </a>
+
+            <div class="image-container">
+              <img
+                src="./assets/02causalinference.png"
+                alt="Project 4"
+                class="project-img"
+                onclick="window.open('https://causal-yelp-ad.streamlit.app/')"         
+                 style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://causal-yelp-ad.streamlit.app/' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Causal Inference</h2>          
+            </a>
+
+            <div class="image-container">
+              <img
+                src="./assets/06m365.png"
+                alt="Project 5"
+                class="project-img"
+                onclick="window.open('https://m365-kpi.streamlit.app/')"         
+                 style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://m365-kpi.streamlit.app/' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Microsoft 365 Analytics</h2>          
+            </a>
+
+             <div class="image-container">
+              <img
+                src="./assets/playeranalytics.png"
+                alt="Project 10"
+                class="project-img"
+                onclick="window.open('https://player-analytics2.streamlit.app/')"         
+                 style="cursor: pointer;"
+              />
+            </div>
+            <a href='https:///player-analytics2.streamlit.app/' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Player Analytics</h2>          
+            </a>
+            
+            
+          </div>
+
+          
+
+          <div class="details-container color-container">
+            
+            <div class="image-container">
+              <img
+                src="./assets/project_3.jpg"
+                alt="Project 5"
+                class="project-img"
+                onclick="window.open('https://github.com/villagraciaa/Sample_Forecasting')"     
+                style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://github.com/villagraciaa/Sample_Forecasting' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Sample Forecasting</h2>          
+            </a>
+
+            <div class="image-container">
+              <img
+                src="./assets/03networkab.png"
+                alt="Project 6"
+                class="project-img"
+                onclick="window.open('https://ab-network.streamlit.app/')"         
+                 style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://ab-network.streamlit.app/' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Network A/B Testing</h2>          
+            </a>
+
+            <div class="image-container">
+              <img
+                src="./assets/threatdetectionnetwork.png"
+                alt="Project 10"
+                class="project-img"
+                onclick="window.open('https://threat-detnet.streamlit.app/')"         
+                 style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://threat-detnet.streamlit.app/' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">Network Threat Detection</h2>          
+            </a>            
+
+            <div class="image-container">
+              <img
+                src="./assets/07aidemandsupply.png"
+                alt="Project 2"
+                class="project-img"
+                onclick="window.open('https://ai-supplychain.streamlit.app/')"         
+                 style="cursor: pointer;"
+              />
+            </div>
+            <a href='https://ai-supplychain.streamlit.app/' target="_blank" rel="noopener noreferrer">
+              <h2 class="experience-sub-title project-title">AI Demand-Supply Matching</h2>          
+            </a>
+            
+          </div>
+          
+        
+
+
+          
+
+      
+          
+        </div>
+      </div>
+      
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./classic.html#certifications'"
+      />
+
+       
+    </section>
+    <section id="certifications">
+      <p class="section__text__p1">Browse My Recent</p>
+      <h1 class="title">Certifications</h1>
+      <p class="section__text__p1"><a href="./portfolio.html#certs">View all credentials and verification links</a></p>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            
+            <div class="article-container">
+              <img
+                src="./assets/IBM_Data_Science.png"
+                alt="IBM Data Science"
+                class="project-img"
+                onclick="window.open('https://coursera.org/share/66a2cec89d116052c61d22f4550d1f50')"         
+                style="cursor: pointer;"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">IBM Data Science</h2>
+
+            <div class="article-container">
+              <img
+                src="./assets/Generative_AI_for_Data_Scientist.png"
+                alt="IBM Generative AI for Data Scientist"
+                class="project-img"
+                onclick="window.open('https://coursera.org/share/b60e2025b83928735be7b67819e93b44')"         
+                style="cursor: pointer;"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">IBM Generative AI for Data Scientist</h2>
+          
+          
+            <div class="article-container">
+              <img
+                src="./assets/ibmdataanalyst.png"
+                alt="IBM Data Analyst"
+                class="project-img"
+                onclick="window.open('https://coursera.org/share/fff44eb757069a9c2d7e9fc5378596e9')"         
+                style="cursor: pointer;"
+              />
+             </div>
+           <h2 class="experience-sub-title project-title">IBM Data Analyst</h2>
+            
+           
+            
+          </div>
+
+
+          <div class="details-container color-container">
+            
+             <div class="article-container">
+              <img
+                src="./assets/MS_Power_BI_Data_Analyst.png"
+                alt="MS Power BI Data Analyst"
+                class="project-img"
+                onclick="window.open('https://coursera.org/share/053765432698fa43f395aacbf0b76116')"         
+                style="cursor: pointer;"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">MS Power BI Data Analyst</h2>       
+         
+
+         
+             <div class="article-container">
+              <img
+                src="./assets/Power_BI_Specialization.png"
+                alt="Microsoft Power BI and Power Platform for Productivity"
+                class="project-img"
+                onclick="window.open('https://coursera.org/share/ea2906f2ecf999f8eb752b525f856d66')"         
+                style="cursor: pointer;"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Microsoft Power BI and Power Platform for Productivity</h2>   
+            
+
+             <div class="article-container">
+              <img
+                src="./assets/AzureAIFun.png"
+                alt="MS Azure AI Fundamentals"
+                class="project-img"
+                onclick="window.open('https://learn.microsoft.com/en-us/users/alreyvillagracia-2850/credentials/certification/azure-ai-fundamentals?tab=credentials-tab')"         
+                style="cursor: pointer;"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">MS Azure AI Fundamentals</h2>  
+
+              <div class="article-container">
+              <img
+                src="./assets/Agentic_AI_and_AI_Agents_for_Leaders.png"
+                alt="Agentic AI and AI Agents for Leaders"
+                class="project-img"
+                onclick="window.open('https://coursera.org/share/e1c544de2c522ba1886d71b8c238db1c')"         
+                style="cursor: pointer;"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Agentic AI and AI Agents for Leaders</h2>  
+
+
+            
+          </div>
+      
+
+
+
+
+
+
+          
+          <div class="details-container color-container">
+
+             <div class="article-container">
+              <img
+                src="./assets/Unilever_Supply_Chain_Data_Analyst.png"
+                alt="Unilever Supply Chain Data Analyst"
+                class="project-img"
+                onclick="window.open('https://coursera.org/share/017aec50700419a72d70560c55422438')"         
+                style="cursor: pointer;"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Unilever Supply Chain Data Analyst</h2>
+
+            
+            <div class="article-container">
+              <img
+                src="./assets/Google_Project_Management.png"
+                alt="Google Project Management"
+                class="project-img"
+                onclick="window.open('https://coursera.org/share/f221b23046ccebd7e904f2e4c771d19d')"         
+                style="cursor: pointer;"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Google Project Management</h2>
+
+            <div class="article-container">
+              <img
+                src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/89321790"
+                alt="IOP Trusted Reviewer"
+                class="project-img"
+                style="width:200px; cursor:pointer;"
+                onclick="window.open('https://accreditations.ioppublishing.org/20007b03-8ff2-40b4-b855-7a6e3f851563')"         
+                
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">IOP Trusted Reviewer</h2>
+                        
+
+
+            
+          </div>
+
+
+
+          
+        </div>
+      </div>
+
+
+
+      
+    <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./classic.html#contact'"
+    />
+
+    
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Get in Touch</p>
+      <h1 class="title">Contact Me</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:alrey.villagracia@gmail.com">alrey.villagracia@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://www.linkedin.com/in/reyvillagracia/">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <style>
+      .quotation {
+        text-align: center;
+        margin: 15px 0; /* Optional margin for spacing */
+      }
+      
+      .quotation p {
+        font-size: 18px; /* Adjust the font size as needed */
+      }
+      
+      .quotation footer {
+        font-size: 19px; /* Adjust the font size of the author attribution */
+      }
+    
+      /* Add margin between the quote divs */
+      .quote-container {
+        display: inline-block;
+        margin-right: 60px; /* Adjust the margin for the desired gap */
+      }
+    </style>
+    <div class="quotation">
+      <div class="quote-container">
+        <p>&ldquo;Trust in the LORD with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight.&rdquo;</p>
+        <footer>&mdash; Proverbs 3:5-6</footer>
+      </div>
+      <div class="quote-container">
+        <p>&ldquo;We cannot solve our problem with the same thinking we used when we created them.&rdquo;</p>
+        <footer>&mdash; Albert Einstein</footer>
+      </div>
+    </div>
+    
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p>Copyright &#169; 2025 Al Rey Villagracia. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
