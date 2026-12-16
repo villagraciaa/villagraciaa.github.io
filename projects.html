@@ -21,6 +21,9 @@
         </ul>
       </div>
     </nav>
+    <nav class="secondary-mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a><a href="portfolio.html#portfolio">Portfolio</a><a href="portfolio.html#certs">Certifications</a>
+    </nav>
 
 <style>
   .tab-btns {
@@ -55,6 +58,7 @@
 
 <section id="projects" style="padding: 40px;">
   <h1>My Projects</h1>
+  <p><a href="portfolio.html#portfolio">View the complete project portfolio</a></p>
   <div class="tab-btns">
     <button onclick="showTab('search')">🔍 Search & IR</button>
     <button onclick="showTab('medical')">🧠 Medical Imaging</button>
@@ -68,11 +72,14 @@
 
 <script>
   async function fetchProjects() {
+    try {
     const res = await fetch('projects.json');
+    if (!res.ok) throw new Error('Project list unavailable');
     const projects = await res.json();
 
     const sections = { search: "", medical: "", logistics: "" };
     projects.forEach(p => {
+      if (!Object.hasOwn(sections, p.category)) return;
       sections[p.category] += `
         <div class="project-card">
           <img src="${p.img}" alt="${p.title}">
@@ -86,6 +93,9 @@
     Object.keys(sections).forEach(id => {
       document.getElementById(id).innerHTML = sections[id];
     });
+    } catch (error) {
+      document.querySelectorAll('.project-section').forEach(el => { el.textContent = 'Unable to load projects. Please use the complete portfolio link above.'; });
+    }
   }
 
   function showTab(category) {

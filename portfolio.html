@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Al Rey Villagracia | Portfolio</title>
+  <title>Al Rey Villagracia | Portfolio & Certifications</title>
+  <meta name="description" content="Data science, AI and research projects, professional credentials and verification links." />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <style>
     body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 40px; background: #f4f7fb; color: #333; }
@@ -53,6 +54,14 @@
     }
     .searchbar .clear:hover { background: #f0f7ff; border-color: #b6d6ff; }
 
+    @media (max-width: 700px) {
+      body { padding: 16px; overflow-wrap: anywhere; }
+      nav.top { position: static; display: flex; flex-wrap: wrap; gap: 12px; padding: 12px; margin-bottom: 20px; border-radius: 10px; }
+      nav.top a { margin-left: 0; }
+      .searchbar input[type="search"] { min-width: 0; flex-basis: 180px; }
+      table { display: block; overflow-x: auto; }
+      th, td { padding: 8px; }
+    }
     .footer { font-size: 12px; color: #777; text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; }
   </style>
 </head>
@@ -219,7 +228,7 @@
           <li><em>Impact:</em> Consistent on-device style previews.</li>
         </ul>
       </li>
-      <li><strong><a href="#" title="CLI/Notebook utility">MOV → MP4 Converter</a></strong> (2025) <span class="tag">NEW</span><br>
+      <li><strong>MOV → MP4 Converter</strong> (2025) <span class="tag">NEW</span><br>
         Batch conversion utility with codec presets.
         <ul class="meta">
           <li><em>Objectives:</em> Standardize deliverables for web and mobile.</li>
@@ -228,7 +237,7 @@
           <li><em>Impact:</em> Reduced upload/processing failures.</li>
         </ul>
       </li>
-      <li><strong><a href="#" title="CLI/Notebook utility">MP3 → WAV Converter</a></strong> (2025) <span class="tag">NEW</span><br>
+      <li><strong>MP3 → WAV Converter</strong> (2025) <span class="tag">NEW</span><br>
         Lightweight audio formatter for ML/ASR.
         <ul class="meta">
           <li><em>Objectives:</em> Normalize audio for feature extraction.</li>
@@ -543,14 +552,23 @@
       const ul = document.getElementById('cert-list');
       ul.innerHTML = '';
       const sorted = items.slice().sort((a,b) => (a.title||'').localeCompare(b.title||''));
+      if (!sorted.length) { const li = document.createElement('li'); li.textContent = 'No matching certifications.'; ul.appendChild(li); }
       sorted.forEach(it => {
         const prov = it.provider ? ` (${it.provider})` : '';
         const title = it.title || '(Untitled)';
         const link = (it.link || '').trim();
         const li = document.createElement('li');
-        li.innerHTML = link && /^https?:\/\//i.test(link)
-          ? `<a href="${link}" target="_blank" rel="noopener noreferrer">${title}</a>${prov}`
-          : `${title}${prov}`;
+        if (/^https?:\/\//i.test(link)) {
+          const a = document.createElement('a');
+          a.href = link;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.textContent = title;
+          li.appendChild(a);
+          li.appendChild(document.createTextNode(prov));
+        } else {
+          li.textContent = title + prov;
+        }
         ul.appendChild(li);
       });
     }
@@ -590,7 +608,7 @@
         console.error('Could not read CourseraCerts.csv. Serve locally via http and verify filename.', e);
         document.getElementById('cert-list').innerHTML =
           '<li style="color:#7f1d1d;background:#fff1f2;border:1px solid #f5c2c7;padding:10px;border-radius:8px;list-style:none;">' +
-          'Could not read CourseraCerts.csv from this folder. Please serve this page via a local server and verify the filename.' +
+          'Unable to load the certification list. Please refresh the page and try again.' +
           '</li>';
       }
     })();

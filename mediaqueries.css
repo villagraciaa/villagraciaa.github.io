@@ -101,3 +101,19 @@
     text-align: justify;
   }
 }
+
+@media screen and (max-width: 1200px) {
+  #profile { height: auto; min-height: 0; margin-bottom: 2rem; }
+  .secondary-mobile-nav { display: flex; flex-wrap: wrap; height: auto; gap: 12px; padding: 16px; }
+  .section__pic-container img { max-height: 100%; }
+}
+@media screen and (max-width: 600px) {
+  #profile, #contact, footer { height: auto; min-height: 0; }
+  .cert-card, .project-card { flex-direction: column; align-items: flex-start !important; }
+  .tab-btns { flex-wrap: wrap; }
+  #socials-container { gap: .75rem; }
+  .section__pic-container { max-width: 100%; }
+  .contact-info-upper-container { max-width: 100%; }
+  .contact-info-container { min-width: 0; }
+  #hamburger-nav { padding: 12px; gap: 10px; }
+}
