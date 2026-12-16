@@ -20,7 +20,7 @@
       "classification": "Scopus match",
       "scopus_title": "Biomass–derived cellulose nanofibrils membrane from rice straw as sustainable separator for high performance supercapacitor",
       "scopus_doi": "10.1016/j.indcrop.2021.113694",
-      "scopus_export_citations": 77
+      "scopus_export_citations": 101
     },
     {
       "openalex_id": "https://openalex.org/W2465394357",
@@ -35,7 +35,7 @@
       "classification": "Scopus match",
       "scopus_title": "Hydrogen adsorption on pristine, defected, and 3d-block transition metal-doped penta-graphene",
       "scopus_doi": "10.1016/j.ijhydene.2016.06.035",
-      "scopus_export_citations": 88
+      "scopus_export_citations": 98
     },
     {
       "openalex_id": "https://openalex.org/W2346977782",
@@ -56,7 +56,7 @@
       "classification": "Scopus match",
       "scopus_title": "Characterization of nanocellulose recovery from Elaeis guineensis frond for sustainable development",
       "scopus_doi": "10.1007/s10098-016-1191-2",
-      "scopus_export_citations": 69
+      "scopus_export_citations": 82
     },
     {
       "openalex_id": "https://openalex.org/W2792609145",
@@ -74,7 +74,7 @@
       "classification": "Scopus match",
       "scopus_title": "Ca and K decorated germanene as hydrogen storage: An ab initio study",
       "scopus_doi": "10.1016/j.ijhydene.2018.01.071",
-      "scopus_export_citations": 62
+      "scopus_export_citations": 71
     },
     {
       "openalex_id": "https://openalex.org/W2474205389",
@@ -99,7 +99,7 @@
       "classification": "Scopus match",
       "scopus_title": "Microwave drying characteristics of microalgae (Chlorella vulgaris) for biofuel production",
       "scopus_doi": "10.1007/s10098-016-1169-0",
-      "scopus_export_citations": 49
+      "scopus_export_citations": 55
     },
     {
       "openalex_id": "https://openalex.org/W2957436704",
@@ -118,7 +118,7 @@
       "classification": "Scopus match",
       "scopus_title": "Unveiling the physicochemical properties of natural Citrus aurantifolia crosslinked tapioca starch/nanocellulose bionanocomposites",
       "scopus_doi": "10.1016/j.indcrop.2019.111548",
-      "scopus_export_citations": 53
+      "scopus_export_citations": 64
     },
     {
       "openalex_id": "https://openalex.org/W4392390128",
@@ -135,7 +135,7 @@
       "classification": "Scopus match",
       "scopus_title": "Bio-based nanomaterials for energy application: A review",
       "scopus_doi": "10.1002/vjch.202300158",
-      "scopus_export_citations": 5
+      "scopus_export_citations": 21
     },
     {
       "openalex_id": "https://openalex.org/W2014594771",
@@ -153,7 +153,7 @@
       "classification": "Scopus match",
       "scopus_title": "Theoretical investigation on single-wall carbon nanotubes doped with nitrogen, pyridine-like nitrogen defects, and transition metal atoms",
       "scopus_doi": "10.1155/2012/104891",
-      "scopus_export_citations": 48
+      "scopus_export_citations": 50
     },
     {
       "openalex_id": "https://openalex.org/W3202701778",
@@ -171,7 +171,7 @@
       "classification": "Scopus match",
       "scopus_title": "A Review on Nanocellulose and Its Application in Supercapacitors",
       "scopus_doi": "10.1002/mame.202100556",
-      "scopus_export_citations": 24
+      "scopus_export_citations": 42
     },
     {
       "openalex_id": "https://openalex.org/W7131115903",
@@ -184,10 +184,10 @@
         "Hui Lin Ong",
         "Gap Soo Chang"
       ],
-      "classification": "Additional record",
-      "scopus_title": null,
-      "scopus_doi": null,
-      "scopus_export_citations": null
+      "classification": "Scopus match",
+      "scopus_title": "DFT study on the electronic and optical properties of graphene-Ti2CO2 bilayer heterostructure",
+      "scopus_doi": "10.1088/1755-1315/1587/1/012056",
+      "scopus_export_citations": 1
     },
     {
       "openalex_id": "https://openalex.org/W2995036778",
@@ -206,7 +206,7 @@
       "classification": "Scopus match",
       "scopus_title": "Performance evaluation of Ag/SnO2 nanocomposite materials as coating material with high capability on antibacterial activity",
       "scopus_doi": "10.1016/j.asej.2019.11.009",
-      "scopus_export_citations": 25
+      "scopus_export_citations": 27
     },
     {
       "openalex_id": "https://openalex.org/W2588431841",
@@ -225,7 +225,7 @@
       "classification": "Scopus match",
       "scopus_title": "DFT Investigation on the Electronic and Water Adsorption Properties of Pristine and N-Doped TiO2 Nanotubes for Photocatalytic Water Splitting Applications",
       "scopus_doi": "10.1007/s11664-017-5342-y",
-      "scopus_export_citations": 25
+      "scopus_export_citations": 27
     },
     {
       "openalex_id": "https://openalex.org/W2781835747",
@@ -244,7 +244,7 @@
       "classification": "Scopus match",
       "scopus_title": "Swelling behavior and chemical stability of chitosan/nanocellulose biocomposites",
       "scopus_doi": "10.1002/pc.24712",
-      "scopus_export_citations": 24
+      "scopus_export_citations": 29
     },
     {
       "openalex_id": "https://openalex.org/W2912414514",
@@ -272,7 +272,7 @@
       "classification": "Scopus match",
       "scopus_title": "Investigation of reverse ionic diffusion in forward-osmosis-aided dewatering of microalgae: A molecular dynamics study",
       "scopus_doi": "10.1016/j.biortech.2019.01.109",
-      "scopus_export_citations": 24
+      "scopus_export_citations": 25
     },
     {
       "openalex_id": "https://openalex.org/W2046968087",
@@ -289,7 +289,7 @@
       "classification": "Scopus match",
       "scopus_title": "Theoretical investigation on the solubilization in water of functionalized single-wall carbon nanotubes",
       "scopus_doi": "10.1155/2012/780815",
-      "scopus_export_citations": 27
+      "scopus_export_citations": 28
     },
     {
       "openalex_id": "https://openalex.org/W2599804424",
@@ -308,7 +308,7 @@
       "classification": "Scopus match",
       "scopus_title": "Ab initio study on hydrogen interaction with calcium decorated silicon carbide nanotube",
       "scopus_doi": "10.1016/j.ijhydene.2017.03.057",
-      "scopus_export_citations": 23
+      "scopus_export_citations": 24
     },
     {
       "openalex_id": "https://openalex.org/W3047929245",
@@ -326,7 +326,7 @@
       "classification": "Scopus match",
       "scopus_title": "Revealing the Water Resistance, Thermal and Biodegradation Properties of Citrus aurantifolia Crosslinked Tapioca Starch/Nanocellulose Bionanocomposites",
       "scopus_doi": "10.1007/s10924-020-01852-2",
-      "scopus_export_citations": 16
+      "scopus_export_citations": 20
     },
     {
       "openalex_id": "https://openalex.org/W4311218192",
@@ -347,7 +347,7 @@
       "classification": "Scopus match",
       "scopus_title": "One-pot preparation of highly porous paddy waste derived-cellulose-silica nanocomposite membrane separator for advanced performances of supercapacitor",
       "scopus_doi": "10.1007/s10570-022-04979-8",
-      "scopus_export_citations": 8
+      "scopus_export_citations": 16
     },
     {
       "openalex_id": "https://openalex.org/W2554729175",
@@ -363,7 +363,7 @@
       "classification": "Scopus match",
       "scopus_title": "H2 adsorption on K decorated germanene surface: An ab-initio investigation",
       "scopus_doi": "10.1088/2053-1591/3/11/115015",
-      "scopus_export_citations": 20
+      "scopus_export_citations": 22
     },
     {
       "openalex_id": "https://openalex.org/W2285983817",
@@ -385,7 +385,7 @@
       "classification": "Scopus match",
       "scopus_title": "Comparative study of microcelluloses isolated from two different biomasses with commercial cellulose",
       "scopus_doi": "10.15376/biores.11.2.3453-3465",
-      "scopus_export_citations": 14
+      "scopus_export_citations": 18
     },
     {
       "openalex_id": "https://openalex.org/W4362693513",
@@ -402,7 +402,7 @@
       "classification": "Scopus match",
       "scopus_title": "Review—Bibliometrics and Current Research Trends on Direct Carbon-Solid Oxide Fuel Cells Utilizing Biomass as Fuel",
       "scopus_doi": "10.1149/1945-7111/accb6d",
-      "scopus_export_citations": 5
+      "scopus_export_citations": 11
     },
     {
       "openalex_id": "https://openalex.org/W3106576425",
@@ -421,7 +421,7 @@
       "classification": "Scopus match",
       "scopus_title": "Hydrogen adsorption on calcium, potassium, and magnesium-decorations aluminene using density functional theory",
       "scopus_doi": "10.1016/j.ijhydene.2020.11.087",
-      "scopus_export_citations": 10
+      "scopus_export_citations": 18
     },
     {
       "openalex_id": "https://openalex.org/W2912571741",
@@ -439,7 +439,7 @@
       "classification": "Scopus match",
       "scopus_title": "First principles study of H2 adsorption on Ni-decorated silicene",
       "scopus_doi": "10.1088/2053-1591/ab0294",
-      "scopus_export_citations": 15
+      "scopus_export_citations": 18
     },
     {
       "openalex_id": "https://openalex.org/W2953733766",
@@ -476,7 +476,7 @@
       "classification": "Scopus match",
       "scopus_title": "Utilization of modified palm kernel shell for biocomposites production",
       "scopus_doi": "10.4028/www.scientific.net/KEM.700.60",
-      "scopus_export_citations": 13
+      "scopus_export_citations": 15
     },
     {
       "openalex_id": "https://openalex.org/W4408224084",
@@ -516,7 +516,7 @@
       "classification": "Scopus match",
       "scopus_title": "Investigation of the drying characteristics of microalgae using microwave irradiation",
       "scopus_doi": "10.1109/HNICEM.2015.7393272",
-      "scopus_export_citations": 10
+      "scopus_export_citations": 11
     },
     {
       "openalex_id": "https://openalex.org/W2612256506",
@@ -555,7 +555,7 @@
       "classification": "Scopus match",
       "scopus_title": "Tapioca starch based green nanocomposites with environmental friendly cross-linker",
       "scopus_doi": "10.3303/CET1756078",
-      "scopus_export_citations": 15
+      "scopus_export_citations": 16
     },
     {
       "openalex_id": "https://openalex.org/W3011324857",
@@ -573,7 +573,7 @@
       "classification": "Scopus match",
       "scopus_title": "Structures and UV resistance of Ag/SnO2 nanocomposite materials synthesized by horizontal vapor phase growth for coating applications",
       "scopus_doi": "10.1016/j.jmrt.2020.03.001",
-      "scopus_export_citations": 12
+      "scopus_export_citations": 15
     },
     {
       "openalex_id": "https://openalex.org/W3035824416",
@@ -590,7 +590,7 @@
       "classification": "Scopus match",
       "scopus_title": "Chemical reactivity and bioactivity properties of pyrazinamide analogs of acetylsalicylic acid and salicylic acid using conceptual density functional theory",
       "scopus_doi": "10.1016/j.heliyon.2020.e04239",
-      "scopus_export_citations": 11
+      "scopus_export_citations": 15
     },
     {
       "openalex_id": "https://openalex.org/W2490907673",
@@ -609,7 +609,7 @@
       "classification": "Scopus match",
       "scopus_title": "Effects of polypropylene methyl polyhedral oligomeric silsesquioxanes and polypropylene-grafted maleic anhydride compatibilizers on the properties of palm kernel shell reinforced polypropylene biocomposites",
       "scopus_doi": "10.1590/0104-1428.2038",
-      "scopus_export_citations": 12
+      "scopus_export_citations": 13
     },
     {
       "openalex_id": "https://openalex.org/W2001296836",
@@ -626,7 +626,7 @@
       "classification": "Scopus match",
       "scopus_title": "Effect of compatibiliser on the accelerated weathering performance of polypropylene-silica nanocomposites",
       "scopus_doi": "10.1179/1432891714Z.000000000993",
-      "scopus_export_citations": 8
+      "scopus_export_citations": 10
     },
     {
       "openalex_id": "https://openalex.org/W2560321973",
@@ -645,7 +645,7 @@
       "classification": "Scopus match",
       "scopus_title": "Effects of stearic acid on tensile, morphological and thermal analysis of polypropylene (PP)/dolomite (DOL) composites",
       "scopus_doi": "",
-      "scopus_export_citations": 10
+      "scopus_export_citations": 12
     },
     {
       "openalex_id": "https://openalex.org/W2612185881",
@@ -663,7 +663,7 @@
       "classification": "Scopus match",
       "scopus_title": "Negative differential resistance in polymer tunnel diodes using atomic layer deposited, TiO2 tunneling barriers at various deposition temperatures",
       "scopus_doi": "10.1016/j.orgel.2017.05.015",
-      "scopus_export_citations": 8
+      "scopus_export_citations": 10
     },
     {
       "openalex_id": "https://openalex.org/W4401643338",
@@ -680,7 +680,7 @@
       "classification": "Scopus match",
       "scopus_title": "Bio-based nanomaterials and their biomedical applications: a short review",
       "scopus_doi": "10.15625/2525-2518/19824",
-      "scopus_export_citations": 0
+      "scopus_export_citations": 5
     },
     {
       "openalex_id": "https://openalex.org/W2533474028",
@@ -718,7 +718,7 @@
       "classification": "Scopus match",
       "scopus_title": "An in silico analysis of the interaction of marine sponge-derived bioactive compounds with type 2 diabetes mellitus targets DPP-4 and PTP1B",
       "scopus_doi": "10.1080/07391102.2024.2301751",
-      "scopus_export_citations": 1
+      "scopus_export_citations": 3
     },
     {
       "openalex_id": "https://openalex.org/W4400686371",
@@ -734,7 +734,7 @@
       "classification": "Scopus match",
       "scopus_title": "First-principles calculation of monolayer PdSe2with Se and Pd vacancy and its effect on quantum capacitance",
       "scopus_doi": "10.1088/1755-1315/1372/1/012007",
-      "scopus_export_citations": 2
+      "scopus_export_citations": 4
     },
     {
       "openalex_id": "https://openalex.org/W4400686680",
@@ -748,7 +748,7 @@
       "classification": "Scopus match",
       "scopus_title": "A comprehensive bibliometric review and analysis on the evolution of nanotube-based hydrogen storage materials via DFT simulations",
       "scopus_doi": "10.1088/1755-1315/1372/1/012098",
-      "scopus_export_citations": 0
+      "scopus_export_citations": 2
     },
     {
       "openalex_id": "https://openalex.org/W4411065349",
@@ -764,7 +764,7 @@
       "classification": "Scopus match",
       "scopus_title": "First-principles calculation of monolayer PdSe2 doped with Zn via single atom substitution and its effect on quantum capacitance",
       "scopus_doi": "10.1088/1755-1315/1500/1/012001",
-      "scopus_export_citations": 0
+      "scopus_export_citations": 1
     },
     {
       "openalex_id": "https://openalex.org/W3016211377",
@@ -799,7 +799,7 @@
       "classification": "Scopus match",
       "scopus_title": "Unit operations applied to drying microalgal biomass",
       "scopus_doi": "10.1016/B978-0-323-90971-6.00006-1",
-      "scopus_export_citations": 3
+      "scopus_export_citations": 6
     },
     {
       "openalex_id": "https://openalex.org/W3015367918",
@@ -819,7 +819,7 @@
       "classification": "Scopus match",
       "scopus_title": "First principles investigation on the nitrogen-doped planar aluminene for hydrogen storage application",
       "scopus_doi": "10.1088/1755-1315/463/1/012103",
-      "scopus_export_citations": 5
+      "scopus_export_citations": 6
     },
     {
       "openalex_id": "https://openalex.org/W2768927822",
@@ -860,7 +860,7 @@
       "classification": "Scopus match",
       "scopus_title": "Preparation and Characterization of Cellulose Acetate from Rice Straw",
       "scopus_doi": "10.1007/978-981-99-1695-5_36",
-      "scopus_export_citations": 2
+      "scopus_export_citations": 4
     },
     {
       "openalex_id": "https://openalex.org/W4404615844",
@@ -877,7 +877,7 @@
       "classification": "Scopus match",
       "scopus_title": "Conventional drying methods to algal biomass: Their applications and recent advances",
       "scopus_doi": "10.1016/B978-0-443-14059-4.00013-1",
-      "scopus_export_citations": 0
+      "scopus_export_citations": 4
     },
     {
       "openalex_id": "https://openalex.org/W2921285848",
@@ -936,7 +936,7 @@
       "classification": "Scopus match",
       "scopus_title": "Density functional theory investigation on hydrogen adsorption on buckled aluminene",
       "scopus_doi": "10.1088/1755-1315/463/1/012105",
-      "scopus_export_citations": 3
+      "scopus_export_citations": 4
     },
     {
       "openalex_id": "https://openalex.org/W2736653241",
@@ -956,7 +956,7 @@
       "classification": "Scopus match",
       "scopus_title": "A comparative study of green composites based on tapioca starch and celluloses",
       "scopus_doi": "10.1063/1.4993361",
-      "scopus_export_citations": 3
+      "scopus_export_citations": 4
     },
     {
       "openalex_id": "https://openalex.org/W2785997138",
@@ -994,7 +994,7 @@
       "classification": "Scopus match",
       "scopus_title": "First principles study on copper passivated armchair graphene nanoribbon for a supercapacitor electrode material",
       "scopus_doi": "10.1016/j.electacta.2023.142753",
-      "scopus_export_citations": 2
+      "scopus_export_citations": 3
     },
     {
       "openalex_id": "https://openalex.org/W4287847623",
@@ -1032,7 +1032,7 @@
       "classification": "Scopus match",
       "scopus_title": "Conversion of Agricultural Wastes into Biochar and Its Characteristics",
       "scopus_doi": "10.1007/978-981-16-4059-9_12",
-      "scopus_export_citations": 1
+      "scopus_export_citations": 2
     },
     {
       "openalex_id": "https://openalex.org/W4293767826",
@@ -1049,7 +1049,7 @@
       "classification": "Scopus match",
       "scopus_title": "Titanium-Decorated Planar Aluminene for Hydrogen Storage Using Density Functional Theory",
       "scopus_doi": "10.4028/p-pa62um",
-      "scopus_export_citations": 2
+      "scopus_export_citations": 3
     },
     {
       "openalex_id": "https://openalex.org/W4387411743",
@@ -1183,7 +1183,7 @@
       "classification": "Scopus match",
       "scopus_title": "In Silico Evaluation of the Interaction of Marine-derived Bioactive Compounds against Heme-oxygenase 1 – a Putative Ferroptosis Target",
       "scopus_doi": "",
-      "scopus_export_citations": 0
+      "scopus_export_citations": 2
     },
     {
       "openalex_id": "https://openalex.org/W2786211317",
@@ -1244,7 +1244,7 @@
       "classification": "Scopus match",
       "scopus_title": "Effect of mesoporous nanoparticles from LCD glass panels waste toward polypropylene based hybrid composites",
       "scopus_doi": "10.1109/HNICEM.2018.8666336",
-      "scopus_export_citations": 1
+      "scopus_export_citations": 2
     },
     {
       "openalex_id": "https://openalex.org/W3017986152",
@@ -1451,10 +1451,10 @@
         "Al Rey Villagracia",
         "Hui Lin Ong"
       ],
-      "classification": "Additional record",
-      "scopus_title": null,
-      "scopus_doi": null,
-      "scopus_export_citations": null
+      "classification": "Scopus match",
+      "scopus_title": "Meta GGA Calculations of the Optical and Electronic Properties of Pristine and N-doped Pentagraphene",
+      "scopus_doi": "10.1007/978-3-031-84809-4_12",
+      "scopus_export_citations": 0
     },
     {
       "openalex_id": "https://openalex.org/W7131093206",
@@ -1466,10 +1466,10 @@
         "Al Rey Villagracia",
         "Alvin B. Culaba"
       ],
-      "classification": "Additional record",
-      "scopus_title": null,
-      "scopus_doi": null,
-      "scopus_export_citations": null
+      "classification": "Scopus match",
+      "scopus_title": "A strategic roadmap for hydrogen integration in smart cities: A PRISMA-based approach to inclusive, scalable, and data-driven deployment",
+      "scopus_doi": "10.1088/1755-1315/1587/1/012013",
+      "scopus_export_citations": 0
     },
     {
       "openalex_id": "https://openalex.org/W7241981756",
