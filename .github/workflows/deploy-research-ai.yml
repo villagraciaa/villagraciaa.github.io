@@ -1,6 +1,12 @@
 name: Deploy research assistant
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'research-ai/worker.mjs'
+      - 'research-ai/wrangler.toml'
+      - 'research-ai/knowledge.json'
+      - '.github/workflows/deploy-research-ai.yml'
 permissions:
   contents: read
 jobs:
@@ -21,3 +27,28 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: research-ai
           command: deploy
+      - name: Verify deployed model and inference
+        shell: python
+        run: |
+          import json, urllib.request, urllib.error, time
+          base = "https://research-assistant.arcvillagracia.workers.dev"
+          origin = "https://villagraciaa.github.io"
+          def call(path, data=None):
+              headers = {"Origin": origin, "User-Agent": "Mozilla/5.0 ResearchPortfolioSmokeTest/1.0"}
+              if data is not None:
+                  headers["Content-Type"] = "application/json"
+              request = urllib.request.Request(base + path, headers=headers, data=None if data is None else json.dumps(data).encode())
+              try:
+                  with urllib.request.urlopen(request, timeout=90) as response:
+                      assert response.headers.get("Access-Control-Allow-Origin") == origin
+                      return json.load(response)
+              except urllib.error.HTTPError as exc:
+                  print("HTTP", exc.code, exc.read(1000).decode(errors="replace"))
+                  raise
+          health = call("/health")
+          print("Health:", json.dumps(health))
+          assert health.get("ready") and health.get("model") == "@cf/google/gemma-4-26b-a4b-it"
+          result = call("/chat", {"question": "What is the Scopus h-index and citation count?", "history": []})
+          print("Answer:", result.get("answer"))
+          assert result.get("answer") and result.get("sources"), result
+          print("Live inference passed")
