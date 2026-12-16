@@ -1,0 +1,45 @@
+name: Research assistant smoke test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/research-ai-smoke.yml'
+      - 'assistant-config.json'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check deployed health and AI response
+        shell: python
+        run: |
+          import json, urllib.request, urllib.error, time
+          base = "https://research-assistant.arcvillagracia.workers.dev"
+          origin = "https://villagraciaa.github.io"
+          def call(path, data=None):
+              headers = {"Origin": origin}
+              if data is not None:
+                  headers["Content-Type"] = "application/json"
+              req = urllib.request.Request(base + path, headers=headers, data=None if data is None else json.dumps(data).encode())
+              with urllib.request.urlopen(req, timeout=60) as res:
+                  assert res.headers.get("Access-Control-Allow-Origin") == origin, "CORS mismatch"
+                  return json.load(res)
+          for attempt in range(3):
+              try:
+                  health = call("/health")
+                  break
+              except (urllib.error.URLError, TimeoutError):
+                  if attempt == 2:
+                      raise
+                  time.sleep(5)
+          assert health.get("ready") is True and health.get("records", 0) >= 151, health
+          print("Health:", json.dumps(health))
+          answer = call("/chat", {"question": "What is Dr. Villagracia's Scopus h-index and citation count?", "history": []})
+          assert isinstance(answer.get("answer"), str) and answer["answer"].strip(), "Missing answer"
+          assert isinstance(answer.get("sources"), list) and len(answer["sources"]) > 0, "Missing sources"
+          print("Answer:", answer["answer"])
+          print("Source count:", len(answer["sources"]))
+          assert "18" in answer["answer"] and ("1116" in answer["answer"].replace(",", "").replace(" ", "")), "Expected snapshot metrics absent"
+          print("PASS: live inference, sources, CORS and expected snapshot metrics")
