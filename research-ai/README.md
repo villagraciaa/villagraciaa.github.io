@@ -7,3 +7,5 @@ GitHub: add Actions secrets CLOUDFLARE_API_TOKEN (Workers edit permissions for t
 Rebuild knowledge.json when public source records change. Review source content, model outputs, citation accuracy and privacy before enabling. The model can still make mistakes.
 
 Model migration: Gemma 4 26B A4B replaces the deprecated Llama 3.1 8B FP8. Deployment now also runs on Worker source changes and includes a live inference test. Public errors expose only sanitized stage and recognized error code.
+
+Hybrid retrieval: BGE Small EN v1.5, 384 dimensions, CLS pooling. Embeddings built before deploy using Cloudflare REST; query embedding uses same model and pooling. Reciprocal rank fusion, lexical-only for exact metrics, fallback on embedding error. Weekly OpenAlex refresh validates author, completeness and count; updates Worker corpus, not historical static catalogue. Retains snapshot artifact for 30 days. Optional OPENALEX_API_KEY for authentication. Source changes rebuild index; weekly refresh fetches again before deployment. No new paid service.
