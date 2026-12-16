@@ -24,12 +24,17 @@ bydoi={doi(r["doi"]):r for r in sc if r.get("doi")}
 bytitle={norm(r["title"]):r for r in sc}
 rows=[]
 for w in raw:
-    if not any(a["author"]["id"].endswith("/"+author) for a in w["authorships"]): raise SystemExit("Unexpected author")
+    authorships=w.get("authorships") or []
+    identities=[(a.get("author") or {}).get("id") for a in authorships]
+    if not any(isinstance(i,str) and i.rstrip("/").split("/")[-1]==author for i in identities):
+        raise SystemExit("Unexpected author in work "+str(w.get("id","unknown")))
+    names=[(a.get("author") or {}).get("display_name") or a.get("raw_author_name") for a in authorships]
+    names=[n.strip() for n in names if isinstance(n,str) and n.strip()]
     d=doi(w.get("doi")); title=w["title"]; c=w["cited_by_count"]
     if not title or not re.fullmatch(r"https://openalex.org/W[0-9]+",w["id"]) or not isinstance(c,int) or c<0 or not w.get("publication_date"): raise SystemExit("Invalid work record")
     match=bydoi.get(d) or bytitle.get(norm(title))
     repo=d.startswith("10.6084/m9.figshare.") and bool(match)
-    r={"openalex_id":w["id"],"title":title,"doi":d,"publication_date":w["publication_date"],"cited_by_count":c,"authors":[a["author"]["display_name"] for a in w["authorships"]],"classification":"Repository version" if repo else "Scopus match" if match else "Additional record"}
+    r={"openalex_id":w["id"],"title":title,"doi":d,"publication_date":w["publication_date"],"cited_by_count":c,"authors":names,"classification":"Repository version" if repo else "Scopus match" if match else "Additional record"}
     if match and not repo: r.update(scopus_title=match["title"],scopus_doi=match.get("doi",""),scopus_export_citations=match["citations"])
     rows.append(r)
 if len({r["openalex_id"] for r in rows})!=len(rows): raise SystemExit("Duplicate work IDs")

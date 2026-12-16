@@ -1,6 +1,10 @@
 name: Refresh research knowledge
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'research-ai/sync_openalex.py'
+      - '.github/workflows/refresh-research-knowledge.yml'
   schedule:
     - cron: '17 13 * * 1'
 permissions:
@@ -33,6 +37,18 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: research-ai
           command: deploy
+      - name: Verify refreshed Worker
+        shell: python
+        run: |
+          import json, urllib.request
+          base="https://research-assistant.arcvillagracia.workers.dev"
+          origin="https://villagraciaa.github.io"
+          with urllib.request.urlopen(urllib.request.Request(base+"/health",headers={"Origin":origin,"User-Agent":"ResearchPortfolioSync/1.0"}),timeout=45) as response:
+              health=json.load(response)
+          with open("research-ai/knowledge.json") as f:
+              expected=len(json.load(f))
+          assert health.get("ready") and health.get("retrieval")=="hybrid" and health.get("records")==expected,health
+          print("Refreshed hybrid Worker health verified:",health)
       - uses: actions/upload-artifact@v4
         with:
           name: research-knowledge-snapshot
