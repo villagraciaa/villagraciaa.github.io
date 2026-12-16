@@ -17,3 +17,34 @@
 
 /* Custom AI-generated conceptual cover illustrations: one shared raster, individually cropped. */
 .concept-cover{display:block;width:100%;aspect-ratio:var(--cover-w)/var(--cover-h);background-color:#0c243b;background-image:url("assets/project-cover-sheet.png");background-repeat:no-repeat;background-size:var(--cover-size) auto;background-position:var(--cover-x) var(--cover-y);border-bottom:1px solid var(--line)}
+
+/* Research platform V2: responsive editorial visual system */
+:root{--accent:#087e91;--surface:#fff;--gold:#d9a94d}
+body{background:radial-gradient(ellipse at top right,#e0f2f5 0,transparent 32rem),var(--bg)}
+[data-theme=dark] body{background:radial-gradient(ellipse at top right,#163948 0,transparent 32rem),var(--bg)}
+.site-header{border-bottom:1px solid var(--line);box-shadow:0 6px 28px #102c4510}
+.site-header nav a:hover{color:var(--blue);text-decoration:underline}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(130deg,#0b2039 0%,#123b53 67%,#125c64 100%);border-radius:24px;box-shadow:0 18px 45px #102b4526}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background-image:radial-gradient(circle,#8ce6f2 1.2px,transparent 1.7px);background-size:28px 28px;mask-image:linear-gradient(90deg,transparent 25%,black)}
+.hero .portrait{border:3px solid #cde8ee;box-shadow:0 12px 30px #0004}
+.hero .eyebrow{color:#9ee9e9}
+.hero .primary{background:#e6f9fa;color:#0b3348}
+.metrics article,.card,.panel,.showcase,.publication,.papers article{border-radius:15px;box-shadow:0 4px 16px #102b4508}
+.card{border-top:3px solid #16869a}
+.metrics article{border-top:3px solid var(--gold)}
+h2{letter-spacing:-.035em}
+.explore-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.explore-strip a{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.explore-strip a:hover{border-color:var(--blue)}
+.explore-strip strong{font-size:1.1rem;color:var(--blue)}
+.explore-strip span{font-size:.9rem;color:var(--muted)}
+.career-timeline{border-left:2px solid var(--line);padding-left:20px;margin-left:8px;display:grid;gap:12px}
+.career-timeline details{position:relative;padding:15px 20px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.career-timeline details::before{content:"";position:absolute;left:-28px;top:23px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.career-timeline summary{cursor:pointer}.career-timeline time{display:inline-block;color:var(--blue);font-weight:750;min-width:100px}.career-timeline p{margin-bottom:0;color:var(--muted)}
+.dash-controls{display:flex;flex-wrap:wrap;gap:14px;align-items:end;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.dash-controls label{display:grid;gap:4px;font-weight:650;font-size:.9rem}.dash-controls select,.dash-controls input{padding:9px;font:inherit;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;max-width:100%}
+.dash-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}.dash-bars{display:grid;gap:8px}.dash-bar{display:grid;grid-template-columns:minmax(70px,1fr) minmax(60px,2fr) 42px;align-items:center;gap:10px;font-size:.85rem}.dash-bar span{overflow-wrap:anywhere}.dash-bar meter{width:100%;height:20px;accent-color:#087e91}.dash-bar strong{text-align:right;font-variant-numeric:tabular-nums}
+.dash-results{list-style:none;padding:0;display:grid;gap:10px}.dash-results li{padding:12px 0;border-bottom:1px solid var(--line)}.dash-results small{display:block;color:var(--muted)}.dash-results button{font:inherit;color:var(--blue);background:transparent;border:0;padding:0;text-align:left;text-decoration:underline;cursor:pointer}
+.dash-network{display:flex;flex-wrap:wrap;gap:8px}.dash-network button{font:inherit;font-size:.87rem;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);padding:7px 12px;cursor:pointer}.dash-network button[aria-pressed=true]{border-color:var(--blue);color:var(--blue);font-weight:750}
+@media(max-width:760px){.explore-strip,.dash-grid{grid-template-columns:1fr}.career-timeline time{min-width:0;display:block}.hero{border-radius:16px}.dash-controls label{flex:1 1 140px}}
